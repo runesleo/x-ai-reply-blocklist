@@ -1,0 +1,86 @@
+# X 疑似自动评论与返佣刷屏账号公开名单
+
+这个仓库记录 X 上疑似自动抢评、刷屏引流的公开账号，供大家核对不同评论区里的行为，并自行决定是否屏蔽或拉黑。
+
+第 1 期（2026-12-30）共 12 个账号，均已被维护者拉黑。维护者检查了 2026-12-28 21:30 至 2026-12-30 12:07（北京时间）发布的 15 条主帖，共收集到 31 条其他人的回复，其中 17 条（54.8%）来自这 12 个账号。这 12 个账号中有 8 个是蓝 V。补充样本和其他作者帖子下的回复只用于佐证，不计入上述统计。
+
+## 收录标准
+
+只依据公开、可复核的行为收录。一个账号满足以下至少一类行为，并且证据足以支持判断，才会加入名单：
+
+1. **高频或模板化评论**：短时间内向多个不同作者连续发送大量回复，或在不同主题下反复发送雷同、简短的复述和附和。回复很快或偶尔重复，单独不足以收录。
+2. **返佣推广伴随刷屏式评论**：公开昵称或简介持续推广返佣，同时在多个主题下发表雷同的短评。单纯推广返佣或使用 AI 写作，不足以收录。
+3. **关联推广账号**：多个账号在公开资料中使用相同的推广联系方式或高度相似的简介，各自发表雷同的短评，并且该账号本身留有相应的公开行为记录。
+
+以下情况不收录：
+
+- 只有一条普通评论、语气像 AI，或评论虽然较多但提供了实质信息、参与了正常讨论。
+- 证据不足、无法核实，或只能凭粉丝数、注册时间、头像、蓝 V 状态等推断的账号。
+
+名单描述的是观察当时的公开行为，**不能直接证明某条评论由 AI 或脚本生成，也不能据此判断账号背后是谁**。我们不调查或公布账号运营者的真实身份。请只用于减少自己评论区的干扰，不要骚扰、围攻或批量举报名单中的账号。
+
+## 数据文件
+
+- [data/blocklist.json](data/blocklist.json)：包含样本概况和账号列表。
+- [data/blocklist.csv](data/blocklist.csv)：与 JSON 内容一致，UTF-8 编码，可直接导入表格。
+
+| 字段 | 说明 |
+| --- | --- |
+| `username` | 观察时的 X 用户名 |
+| `user_id` | X 数字用户 ID，以字符串保存，避免精度丢失；用户名变更后以此核对 |
+| `category` | `high_frequency_template_replies`（高频或模板化评论）、`associated_affiliate_replies`（关联返佣推广评论）、`affiliate_promotional_replies`（返佣推广评论） |
+| `verified` | 观察时该账号是否为 X 认证账号，**不表示**已经证明其使用自动化 |
+| `evidence_summary` | 公开行为摘要，时间均为北京时间（UTC+8） |
+| `added_date` | 加入名单的日期 |
+| `status` | `blocked_by_maintainer` 表示维护者已拉黑 |
+| `evidence_urls` | 部分公开回复的链接；CSV 中用空格分隔。原帖可能已被删除或无法查看，公开昵称和简介也可能已经改变 |
+
+```python
+import csv
+import json
+
+with open("data/blocklist.json", encoding="utf-8") as f:
+    accounts = json.load(f)["accounts"]
+
+with open("data/blocklist.csv", encoding="utf-8", newline="") as f:
+    rows = list(csv.DictReader(f))
+
+for account in accounts:
+    print(account["user_id"], account["username"], account["evidence_summary"])
+```
+
+使用前请自行核对证据和 X 当前显示的账号信息。本仓库不会替任何人执行拉黑。定期重新下载，以同步新增和移出的记录。
+
+## 补充新账号或交叉验证
+
+- 还不方便修改数据时，使用 [提报新账号 Issue](https://github.com/runesleo/x-ai-reply-blocklist/issues/new?template=submit-account.md)。
+- 直接补数据时，Fork 本仓库并提交 Pull Request。请同时更新 JSON 和 CSV，保持两者一致，并在 PR 中填写[补充与交叉验证模板](.github/pull_request_template.md)。
+- 想复核已有账号时，可在相关 Issue 或 PR 中提供支持或反驳的公开证据，例如该账号在自己评论区的回复，或有实质内容的正常对话。
+
+每次提报**必须**附上该账号的公开推文链接及行为说明，包括发布时间、时间跨度、回复数量和涉及的不同作者；关联账号还需说明多个账号之间公开可见的共同点。没有公开行为证据的提报不会收录。维护者会核对证据、检查重复项，满足收录标准后才合并。
+
+所有公开提交都请隐去 QQ 号、Telegram 账号、微信、邀请码、手机号、邮箱等联系方式，只描述「与另外几个账号共用同一公开简介联系方式」。不要提交私信、截图中的个人信息或其他非公开内容。
+
+## 误伤申诉与移出
+
+账号本人或其他发现误判的人，都可以提交 [误伤申诉 Issue](https://github.com/runesleo/x-ai-reply-blocklist/issues/new?template=appeal-removal.md)，或直接提交移出该账号的 Pull Request。
+
+1. 写明名单中的 `username` 或 `user_id`，以及申诉原因，例如账号认错、证据失效，或原有记录遗漏了重要上下文。可以附上公开反证。
+2. 维护者复查名单记录和相关公开证据。涉及隐私泄露的内容会优先处理并从当前公开内容中删除。
+3. **核实存在误伤后，在 24–48 小时内**从 JSON 和 CSV 中同步删除该账号，并在申诉或 PR 中说明处理结果。复查后决定保留的，也会在原讨论中说明依据。
+
+已因误伤移出的账号，不会仅凭旧记录重新收录；如有新的情况，需要提交新的公开证据并重新审核。从本仓库移出不会自动解除维护者或其他使用者在 X 上的拉黑，也不会删除第三方已经下载或 Fork 的副本。Git 历史中仍可能保留早期记录；如需进一步处理隐私问题，可在申诉中提出。
+
+## 隐私
+
+仓库只保存识别账号和核对行为所需的公开信息，不保存联系方式原文、完整简介或原始抓取数据。发现仓库或讨论中出现个人信息，请通过 Issue 告知具体位置，不要在 Issue 中重复粘贴这些信息。
+
+## English summary
+
+This repository lists X accounts observed sending high-frequency or repetitive replies, sometimes alongside affiliate promotion. The first batch contains 12 accounts blocked by the maintainer on December 30, 2026. Entries are based on public behavior and do not prove that an account uses AI or identify its operator.
+
+Use `data/blocklist.json` or `data/blocklist.csv` for your own moderation, and verify entries independently. To add or cross-check an account, open a pull request or an issue with links to public posts and a factual description. For a false positive, open an appeal issue or a removal pull request. Confirmed errors are removed from both data files within 24–48 hours after verification. Do not post personal information or contact details, and do not use this list to harass anyone.
+
+## License
+
+[MIT](LICENSE)
