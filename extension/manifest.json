@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "X AI Reply Blocker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "在 X 帖子详情页本地折叠公开名单中账号的回复，可逐条展开。",
   "content_scripts": [
     {
