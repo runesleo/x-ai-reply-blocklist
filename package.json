@@ -1,0 +1,14 @@
+{
+  "name": "x-ai-reply-blocklist",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node --test --test-isolation=none",
+    "browser:install": "playwright-core install chromium",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.62.1"
+  }
+}

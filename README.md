@@ -4,13 +4,37 @@
 
 这个仓库记录 X 上疑似自动抢评、刷屏引流的公开账号，供大家核对不同评论区里的行为，并自行决定是否屏蔽或拉黑。
 
-截至 2026-12-30 第 3 期，名单共 70 个账号，其中 12 个是蓝 V（17.1%）。
+想直接清理自己的阅读界面？[安装油猴脚本或 Chrome 扩展](#在浏览器里折叠回复)，保留随时展开原文的选择。
+
+截至 2026-12-30 第 2 期，名单共 64 个账号，其中 9 个是蓝 V（14.1%）。
 
 - **第 1 期（12 个，维护者已拉黑）**：维护者检查了 2026-12-28 21:30 至 2026-12-30 12:07（北京时间）发布的 15 条主帖，共收集到 31 条其他人的回复，其中 17 条（54.8%）来自这 12 个账号。这 12 个账号中有 8 个是蓝 V。补充样本和其他作者帖子下的回复只用于佐证，不计入上述统计。
 - **第 2 期（新增 52 个，仅列入名单，维护者未对其执行拉黑）**：其中 3 个在 @runes_leo 更早的评论区出现过，另外 49 个来自同一批返佣推广账号在其他作者帖子下的公开回复。这 52 个账号都有一条公开回复直接露出了生成评论的痕迹：要么把生成评论的格式要求或思考过程原样发了出来（例如限定 5–15 字、口语、无标点），要么以 AI 助手的口吻拒绝为某条推文代写评论、并表示可以换个话题帮忙写。
-- **第 3 期（新增 6 个，仅列入名单，维护者未对其执行拉黑）**：这 6 个账号都在 2026-12-30 @runes_leo 的评论区出现过。其中 1 个公开昵称推广返佣，同时在多个主题下发表雷同的简短附和；另外 5 个在短时间内向多个不同作者连续发出模板化回复。这 6 个账号中有 3 个是蓝 V。
 
-按来源统计：21 个来自 @runes_leo 评论区，49 个来自同批账号在其他作者帖子下的公开痕迹。
+按来源统计：15 个来自 @runes_leo 评论区，49 个来自同批账号在其他作者帖子下的公开痕迹。
+
+## 在浏览器里折叠回复
+
+打开 x.com 的帖子详情页，名单中账号的回复会收成一行。点「展开 @用户名 的回复」可以查看原文，再点「收起」即可折回。**下面两种方式选一种安装。** 两个版本都覆盖完整名单，包括仅列入名单的账号。
+
+### 油猴脚本（一键安装）
+
+1. 在桌面浏览器安装并启用 [Tampermonkey](https://www.tampermonkey.net/)。在 Chrome 中打开 `chrome://extensions/`，进入 Tampermonkey 的「详情」，开启「允许运行用户脚本」。旧版 Chrome 没有该选项时，在扩展管理页开启「开发者模式」。
+2. [一键安装主分支的油猴脚本](https://raw.githubusercontent.com/runesleo/x-ai-reply-blocklist/main/userscript/x-ai-reply-blocker.user.js)，在 Tampermonkey 中确认脚本名为 **X AI Reply Blocker**，点击「安装」。如只看到源码，复制全文，在 Tampermonkey「添加新脚本」中替换全部默认内容并保存。试用尚未合并的分支时，打开[本分支脚本](userscript/x-ai-reply-blocker.user.js) 再点 **Raw**。
+3. 确认脚本已启用并允许 Tampermonkey 访问 x.com，刷新已打开的 X 标签页。
+
+### Chrome 扩展（Manifest V3）
+
+1. [下载主分支 ZIP](https://github.com/runesleo/x-ai-reply-blocklist/archive/refs/heads/main.zip)，解压到准备长期保留的目录。试用其他分支时，在 GitHub 切到对应分支，选择 **Code → Download ZIP**。
+2. 打开 `chrome://extensions/`，开启右上角「开发者模式」，点击「加载已解压的扩展程序」。
+3. 选中解压后直接包含 [manifest.json](extension/manifest.json) 的 **`extension/` 子目录**。确认扩展列表出现 **X AI Reply Blocker**，允许其访问 x.com，刷新 X 标签页。无需运行构建命令。
+
+### 确认效果、更新与卸载
+
+- 打开一条有名单账号回复的帖子，滚动加载回复。在原位置点「展开」再收起。首页、个人主页和当前打开的帖子本身不会折叠。直接打开某条回复的永久链接时，它就是当前帖。
+- 只在本地改变显示，不调用 X 接口、不执行拉黑、不上传浏览记录。优先核对页面提供的作者数字 ID，缺失时按用户名精确匹配，忽略大小写。改名或用户名被他人接手时可能漏判或误判。X 改版、无法找到当前帖或无法核对作者和时间链接时可能不折叠。
+- 名单随版本打包，移出记录后也需要更新。油猴可重新点击安装链接确认更新。Chrome 版用新包替换原目录中的 `extension/` 内容，再在扩展管理页点击该扩展的「重新加载」。最后刷新 X 标签页。
+- 要停用或删除，在 Tampermonkey 管理面板或 Chrome 扩展管理页中禁用或移除对应项，然后刷新页面。
 
 ## 收录标准
 
@@ -42,7 +66,7 @@
 | `evidence_summary` | 公开行为摘要，时间均为北京时间（UTC+8） |
 | `added_date` | 加入名单的日期 |
 | `status` | `blocked_by_maintainer` 表示维护者已拉黑；`listed_not_blocked` 表示仅列入名单 |
-| `batch` | 加入批次，`2026-12-30-v1` 为第 1 期，`2026-12-30-v2` 为第 2 期，`2026-12-30-v3` 为第 3 期 |
+| `batch` | 加入批次，`2026-12-30-v1` 为第 1 期，`2026-12-30-v2` 为第 2 期 |
 | `source` | `runes_leo_replies` 表示在 @runes_leo 评论区出现过；`same_network_public_trace` 表示来自同批账号在其他作者帖子下的公开痕迹 |
 | `evidence_urls` | 部分公开回复的链接；CSV 中用空格分隔。原帖可能已被删除或无法查看，公开昵称和简介也可能已经改变 |
 
@@ -94,9 +118,28 @@ python3 scripts/validate.py
 
 仓库只保存识别账号和核对行为所需的公开信息，不保存联系方式原文、完整简介或原始抓取数据。发现仓库或讨论中出现个人信息，请通过 Issue 告知具体位置，不要在 Issue 中重复粘贴这些信息。
 
+## 更新浏览器版本与运行测试
+
+在仓库根目录用 Node.js 24 运行。修改名单时同步更新 JSON、统计数据和 CSV。发布脚本更新前递增 `extension/manifest.json` 中的版本号，再执行下面两条命令。
+
+```sh
+npm run build
+npm test
+```
+
+构建只从 JSON 取用户名和字符串 ID，生成 `extension/accounts.js`，再按 manifest 的顺序打包成独立油猴脚本。请一起提交两个生成文件。单元测试无需安装依赖，会校验名单、URL 匹配、MV3 配置和打包结果是否一致。仅做校验时直接运行 `npm test`，不用先构建。
+
+浏览器回归测试使用独立 Chromium 配置，加载解压版扩展或注入完整脚本。测试拦截页面请求，用本地页面检查折叠、展开、动态加载和站内跳转，不需要 X 账号。
+
+```sh
+npm ci --ignore-scripts
+npm run browser:install
+npm run test:browser
+```
+
 ## English summary
 
-This repository lists X accounts observed sending high-frequency or repetitive replies, sometimes alongside affiliate promotion. As of December 30, 2026, the list contains 70 accounts: the first batch of 12 accounts blocked by the maintainer, plus 52 accounts added in the second batch and 6 in the third batch that are listed but not blocked by the maintainer. Most second-batch entries are included because a public reply exposed the comment-generation instructions or answered in the voice of an AI assistant. All six third-batch accounts were seen replying to @runes_leo on December 30, 2026: one promotes affiliate rebates in its display name while posting similar short replies across topics, and five sent template-like replies to several different authors in quick succession. In total, 12 accounts (17.1%) were verified on X at the time of observation, 21 were seen in replies to @runes_leo, and 49 come from public traces of the same account network under other authors' posts. Entries are based on public behavior and do not prove that an account uses AI or identify its operator.
+This repository lists X accounts observed sending high-frequency or repetitive replies, sometimes alongside affiliate promotion. As of December 30, 2026, the list contains 64 accounts: the first batch of 12 accounts blocked by the maintainer, plus 52 accounts added in the second batch that are listed but not blocked by the maintainer. Most second-batch entries are included because a public reply exposed the comment-generation instructions or answered in the voice of an AI assistant. Entries are based on public behavior and do not prove that an account uses AI or identify its operator.
 
 Use `data/blocklist.json` or `data/blocklist.csv` for your own moderation, and verify entries independently. To add or cross-check an account, open a pull request or an issue with links to public posts and a factual description. Before opening a pull request, run `python3 scripts/validate.py` (Python 3 standard library only); GitHub Actions runs the same check on every pull request. For a false positive, open an appeal issue or a removal pull request. Confirmed errors are removed from both data files within 24–48 hours after verification. Do not post personal information or contact details, and do not use this list to harass anyone.
 

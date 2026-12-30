@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "batch": 3,
+  "batch": 2,
   "updated_date": "2026-12-30",
   "observed_date": "2026-12-30",
   "timezone": "Asia/Shanghai",
@@ -972,132 +972,29 @@
       ],
       "batch": "2026-12-30-v2",
       "source": "runes_leo_replies"
-    },
-    {
-      "username": "PetrucciMonia",
-      "user_id": "726860187718569984",
-      "category": "affiliate_promotional_replies",
-      "verified": false,
-      "evidence_summary": "公开昵称推广返佣。2026-12-25 02:07:08 至 2026-12-30 13:23:27（北京时间），最近抽查的 25 条帖子全部为回复，涉及 20 个不同作者；25 条均为 7–13 字、无标点的简短附和或概括，分布在新闻、娱乐、加密货币和 AI 等不同主题下，且都在所回复帖子发布后 97–616 秒内发出。",
-      "added_date": "2026-12-30",
-      "status": "listed_not_blocked",
-      "evidence_urls": [
-        "https://x.com/PetrucciMonia/status/2138143908068737057",
-        "https://x.com/PetrucciMonia/status/2138045365391880404",
-        "https://x.com/PetrucciMonia/status/2137958478669132063",
-        "https://x.com/PetrucciMonia/status/2137855925931381173"
-      ],
-      "batch": "2026-12-30-v3",
-      "source": "runes_leo_replies"
-    },
-    {
-      "username": "Michael_mcc7",
-      "user_id": "2940993262",
-      "category": "high_frequency_template_replies",
-      "verified": false,
-      "evidence_summary": "2026-12-30 11:32:04 至 15:05:36（北京时间），213 分钟内向 20 个不同作者发出 25 条回复，抽查的 25 条帖子全部为回复，分布在 25 个不同对话中。其中 20 条采用两句式，先概述原帖内容，再补一句简短评价或保留意见；有 7 条以「按」开头。14:02:53 至 14:03:04（北京时间）的 11 秒内连续回复了 3 个不同作者。",
-      "added_date": "2026-12-30",
-      "status": "listed_not_blocked",
-      "evidence_urls": [
-        "https://x.com/Michael_mcc7/status/2138163754345070918",
-        "https://x.com/Michael_mcc7/status/2138153881502974436",
-        "https://x.com/Michael_mcc7/status/2138153853497565539",
-        "https://x.com/Michael_mcc7/status/2138153832723169540"
-      ],
-      "batch": "2026-12-30-v3",
-      "source": "runes_leo_replies"
-    },
-    {
-      "username": "MrWhich01",
-      "user_id": "2047525874447388672",
-      "category": "high_frequency_template_replies",
-      "verified": false,
-      "evidence_summary": "2026-12-30 15:02:22 至 15:04:40（北京时间），138 秒内连续向 5 个不同作者发出 5 条回复，间隔中位数为 22.5 秒。每条长度为 61–79 字，所回复的帖子涉及副业、创业和 AI 产品等不同主题，回复内容均转向创业、产品或商业验证。可检索到的公开帖子共 6 条，其余 1 条为随后发布的自我介绍。",
-      "added_date": "2026-12-30",
-      "status": "listed_not_blocked",
-      "evidence_urls": [
-        "https://x.com/MrWhich01/status/2138169208303431837",
-        "https://x.com/MrWhich01/status/2138169380232196495",
-        "https://x.com/MrWhich01/status/2138169290432074013",
-        "https://x.com/MrWhich01/status/2138168801288200518"
-      ],
-      "batch": "2026-12-30-v3",
-      "source": "runes_leo_replies"
-    },
-    {
-      "username": "freestyle_error",
-      "user_id": "348797033",
-      "category": "high_frequency_template_replies",
-      "verified": true,
-      "evidence_summary": "2026-12-30 14:38:07 至 15:08:38（北京时间），1831 秒（约 30.5 分钟）内向 24 个不同作者连续发出 25 条回复，抽查的 25 条帖子全部为回复，间隔中位数为 65 秒。25 条均为无标点短评，多数先用几个字概括原帖，再接一句简短附和，涉及创作者增长、算法、AI 和科技新闻等不同主题。另于同日 14:30:23（北京时间）在 @runes_leo 的帖子下留下同类无标点短评。",
-      "added_date": "2026-12-30",
-      "status": "listed_not_blocked",
-      "evidence_urls": [
-        "https://x.com/freestyle_error/status/2138160752854958094",
-        "https://x.com/freestyle_error/status/2138170378287739106",
-        "https://x.com/freestyle_error/status/2138168375583088873",
-        "https://x.com/freestyle_error/status/2138166626239631790"
-      ],
-      "batch": "2026-12-30-v3",
-      "source": "runes_leo_replies"
-    },
-    {
-      "username": "SunspotAlgo",
-      "user_id": "1927269319601209344",
-      "category": "high_frequency_template_replies",
-      "verified": true,
-      "evidence_summary": "2026-12-30 14:25:30 至 15:07:18（北京时间），2508 秒（约 41.8 分钟）内向 24 个不同作者连续发出 24 条回复，间隔中位数为 76 秒。这些回复均为一句式的简短市场评论，多数用逗号连接几个短分句；其中 14:25:30 至 14:55:26（北京时间）向 17 个不同作者发出了 17 条。另于同日 12:47:00（北京时间）在 @runes_leo 的帖子下留下一句式短评。",
-      "added_date": "2026-12-30",
-      "status": "listed_not_blocked",
-      "evidence_urls": [
-        "https://x.com/SunspotAlgo/status/2138134738070278350",
-        "https://x.com/SunspotAlgo/status/2138170046036009189",
-        "https://x.com/SunspotAlgo/status/2138168610157949400",
-        "https://x.com/SunspotAlgo/status/2138159523601039437"
-      ],
-      "batch": "2026-12-30-v3",
-      "source": "runes_leo_replies"
-    },
-    {
-      "username": "ccllccllcl",
-      "user_id": "885395762506375168",
-      "category": "high_frequency_template_replies",
-      "verified": true,
-      "evidence_summary": "2026-12-30 14:03:31 至 15:05:07（北京时间），3696 秒（约 61.6 分钟）内向 25 个不同作者发出 25 条回复，抽查的 25 条帖子全部为回复，其中 22 条不超过 4 个字，多为一两个词的附和，如「省事」「同意」「真实」「强」。14:34:48 至 14:37:44（北京时间）的 176 秒内向 10 个不同作者发出 10 条回复；15:01:32 至 15:05:07（北京时间）的 215 秒内又向另外 10 个不同作者发出 10 条回复。另于同日 10:56:54（北京时间）在 @runes_leo 的帖子下留下无标点短评。",
-      "added_date": "2026-12-30",
-      "status": "listed_not_blocked",
-      "evidence_urls": [
-        "https://x.com/ccllccllcl/status/2138107030766530706",
-        "https://x.com/ccllccllcl/status/2138169493285408825",
-        "https://x.com/ccllccllcl/status/2138169410552836383",
-        "https://x.com/ccllccllcl/status/2138162602262016407"
-      ],
-      "batch": "2026-12-30-v3",
-      "source": "runes_leo_replies"
     }
   ],
   "totals": {
-    "accounts": 70,
-    "verified_accounts": 12,
-    "verified_share": 0.1714,
+    "accounts": 64,
+    "verified_accounts": 9,
+    "verified_share": 0.1406,
     "by_batch": {
       "2026-12-30-v1": 12,
-      "2026-12-30-v2": 52,
-      "2026-12-30-v3": 6
+      "2026-12-30-v2": 52
     },
     "by_category": {
       "associated_affiliate_replies": 40,
-      "high_frequency_template_replies": 10,
-      "affiliate_promotional_replies": 19,
+      "high_frequency_template_replies": 5,
+      "affiliate_promotional_replies": 18,
       "ai_generation_trace_replies": 1
     },
     "by_source": {
-      "runes_leo_replies": 21,
+      "runes_leo_replies": 15,
       "same_network_public_trace": 49
     },
     "by_status": {
       "blocked_by_maintainer": 12,
-      "listed_not_blocked": 58
+      "listed_not_blocked": 52
     }
   }
 }
