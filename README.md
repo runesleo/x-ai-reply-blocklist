@@ -6,13 +6,14 @@
 
 想直接清理自己的阅读界面？[安装油猴脚本或 Chrome 扩展](#在浏览器里折叠回复)，保留随时展开原文的选择。
 
-截至 2026-12-30 第 3 期，名单共 70 个账号，其中 12 个是蓝 V（17.1%）。
+截至 2026-12-30 第 4 期，名单共 86 个账号，其中 15 个是蓝 V（17.4%）。
 
 - **第 1 期（12 个，维护者已拉黑）**：维护者检查了 2026-12-28 21:30 至 2026-12-30 12:07（北京时间）发布的 15 条主帖，共收集到 31 条其他人的回复，其中 17 条（54.8%）来自这 12 个账号。这 12 个账号中有 8 个是蓝 V。补充样本和其他作者帖子下的回复只用于佐证，不计入上述统计。
 - **第 2 期（新增 52 个，仅列入名单，维护者未对其执行拉黑）**：其中 3 个在 @runes_leo 更早的评论区出现过，另外 49 个来自同一批返佣推广账号在其他作者帖子下的公开回复。这 52 个账号都有一条公开回复直接露出了生成评论的痕迹：要么把生成评论的格式要求或思考过程原样发了出来（例如限定 5–15 字、口语、无标点），要么以 AI 助手的口吻拒绝为某条推文代写评论、并表示可以换个话题帮忙写。
 - **第 3 期（新增 6 个，仅列入名单，维护者未对其执行拉黑）**：这 6 个账号都在 2026-12-30 @runes_leo 的评论区出现过。其中 1 个公开昵称推广返佣，同时在多个主题下发表雷同的简短附和；另外 5 个在短时间内向多个不同作者连续发出模板化回复。这 6 个账号中有 3 个是蓝 V。
+- **第 4 期（新增 16 个，仅列入名单，维护者未对其执行拉黑）**：其中 3 个在 @runes_leo 的评论区出现过：1 个公开昵称推广返佣，同时在加密、AI、时事等多个无关主题下发表无标点短评；另外 2 个在短时间内向多个不同作者连续发出模板化回复。其余 13 个来自同批账号在其他作者帖子下的公开痕迹，每个都有一条公开回复直接露出了生成评论的痕迹：2 个把生成评论的格式要求或代写指令原样发了出来，11 个以 AI 助手的口吻拒绝为某条推文代写评论。这 13 个中有 12 个公开昵称推广返佣，其中 3 个的公开简介还与同批多个返佣账号共用同一推广联系方式。这 16 个账号中有 3 个是蓝 V。
 
-按来源统计：21 个来自 @runes_leo 评论区，49 个来自同批账号在其他作者帖子下的公开痕迹。
+按来源统计：24 个来自 @runes_leo 评论区，62 个来自同批账号在其他作者帖子下的公开痕迹。
 
 ## 在浏览器里折叠回复
 
@@ -67,7 +68,7 @@
 | `evidence_summary` | 公开行为摘要，时间均为北京时间（UTC+8） |
 | `added_date` | 加入名单的日期 |
 | `status` | `blocked_by_maintainer` 表示维护者已拉黑；`listed_not_blocked` 表示仅列入名单 |
-| `batch` | 加入批次，`2026-12-30-v1` 为第 1 期，`2026-12-30-v2` 为第 2 期，`2026-12-30-v3` 为第 3 期 |
+| `batch` | 加入批次，`2026-12-30-v1` 为第 1 期，`2026-12-30-v2` 为第 2 期，`2026-12-30-v3` 为第 3 期，`2026-12-30-v4` 为第 4 期 |
 | `source` | `runes_leo_replies` 表示在 @runes_leo 评论区出现过；`same_network_public_trace` 表示来自同批账号在其他作者帖子下的公开痕迹 |
 | `evidence_urls` | 部分公开回复的链接；CSV 中用空格分隔。原帖可能已被删除或无法查看，公开昵称和简介也可能已经改变 |
 
@@ -140,7 +141,7 @@ npm run test:browser
 
 ## English summary
 
-This repository lists X accounts observed sending high-frequency or repetitive replies, sometimes alongside affiliate promotion. As of December 30, 2026, the list contains 70 accounts: the first batch of 12 accounts blocked by the maintainer, plus 52 accounts added in the second batch and 6 in the third batch that are listed but not blocked by the maintainer. Most second-batch entries are included because a public reply exposed the comment-generation instructions or answered in the voice of an AI assistant. All six third-batch accounts were seen replying to @runes_leo on December 30, 2026: one promotes affiliate rebates in its display name while posting similar short replies across topics, and five sent template-like replies to several different authors in quick succession. In total, 12 accounts (17.1%) were verified on X at the time of observation, 21 were seen in replies to @runes_leo, and 49 come from public traces of the same account network under other authors' posts. Entries are based on public behavior and do not prove that an account uses AI or identify its operator.
+This repository lists X accounts observed sending high-frequency or repetitive replies, sometimes alongside affiliate promotion. As of December 30, 2026, the list contains 86 accounts: the first batch of 12 accounts blocked by the maintainer, plus 52 accounts added in the second batch, 6 in the third batch and 16 in the fourth batch that are listed but not blocked by the maintainer. Most second-batch entries are included because a public reply exposed the comment-generation instructions or answered in the voice of an AI assistant. All six third-batch accounts were seen replying to @runes_leo on December 30, 2026: one promotes affiliate rebates in its display name while posting similar short replies across topics, and five sent template-like replies to several different authors in quick succession. In the fourth batch, three accounts were seen replying to @runes_leo: one promotes affiliate rebates in its display name while posting short replies across unrelated topics, and two sent template-like replies to many different authors in quick succession. The other 13 come from public traces of the same account network under other authors' posts, and each has a public reply that exposed the comment-generation instructions or answered in the voice of an AI assistant; 12 of them promote affiliate rebates in their display names. In total, 15 accounts (17.4%) were verified on X at the time of observation, 24 were seen in replies to @runes_leo, and 62 come from public traces of the same account network under other authors' posts. Entries are based on public behavior and do not prove that an account uses AI or identify its operator.
 
 Use `data/blocklist.json` or `data/blocklist.csv` for your own moderation, and verify entries independently. To add or cross-check an account, open a pull request or an issue with links to public posts and a factual description. Before opening a pull request, run `python3 scripts/validate.py` (Python 3 standard library only); GitHub Actions runs the same check on every pull request. For a false positive, open an appeal issue or a removal pull request. Confirmed errors are removed from both data files within 24–48 hours after verification. Do not post personal information or contact details, and do not use this list to harass anyone.
 
