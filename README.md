@@ -1,5 +1,7 @@
 # X 疑似自动评论与返佣刷屏账号公开名单
 
+[![Validate data](https://github.com/runesleo/x-ai-reply-blocklist/actions/workflows/validate.yml/badge.svg)](https://github.com/runesleo/x-ai-reply-blocklist/actions/workflows/validate.yml)
+
 这个仓库记录 X 上疑似自动抢评、刷屏引流的公开账号，供大家核对不同评论区里的行为，并自行决定是否屏蔽或拉黑。
 
 截至 2026-12-30 第 3 期，名单共 70 个账号，其中 12 个是蓝 V（17.1%）。
@@ -66,6 +68,14 @@ for account in accounts:
 - 直接补数据时，Fork 本仓库并提交 Pull Request。请同时更新 JSON 和 CSV，保持两者一致，并在 PR 中填写[补充与交叉验证模板](.github/pull_request_template.md)。
 - 想复核已有账号时，可在相关 Issue 或 PR 中提供支持或反驳的公开证据，例如该账号在自己评论区的回复，或有实质内容的正常对话。
 
+提交 PR 前，请在仓库根目录运行校验脚本（只需要 Python 3，不用安装依赖）：
+
+```bash
+python3 scripts/validate.py
+```
+
+脚本会检查 JSON 与 CSV 是否逐行一致、`user_id` 和用户名是否重复、字段取值和 `totals` 统计是否正确、证据链接是否为 x.com 推文链接且用户名与该账号一致，以及是否混入邮箱、手机号、QQ、微信、Telegram、邀请码等联系方式。GitHub Actions 会对每个 PR 和推送到 `main` 的提交运行同一脚本。
+
 每次提报**必须**附上该账号的公开推文链接及行为说明，包括发布时间、时间跨度、回复数量和涉及的不同作者；关联账号还需说明多个账号之间公开可见的共同点。没有公开行为证据的提报不会收录。维护者会核对证据、检查重复项，满足收录标准后才合并。
 
 所有公开提交都请隐去 QQ 号、Telegram 账号、微信、邀请码、手机号、邮箱等联系方式，只描述「与另外几个账号共用同一公开简介联系方式」。不要提交私信、截图中的个人信息或其他非公开内容。
@@ -88,7 +98,7 @@ for account in accounts:
 
 This repository lists X accounts observed sending high-frequency or repetitive replies, sometimes alongside affiliate promotion. As of December 30, 2026, the list contains 70 accounts: the first batch of 12 accounts blocked by the maintainer, plus 52 accounts added in the second batch and 6 in the third batch that are listed but not blocked by the maintainer. Most second-batch entries are included because a public reply exposed the comment-generation instructions or answered in the voice of an AI assistant. All six third-batch accounts were seen replying to @runes_leo on December 30, 2026: one promotes affiliate rebates in its display name while posting similar short replies across topics, and five sent template-like replies to several different authors in quick succession. In total, 12 accounts (17.1%) were verified on X at the time of observation, 21 were seen in replies to @runes_leo, and 49 come from public traces of the same account network under other authors' posts. Entries are based on public behavior and do not prove that an account uses AI or identify its operator.
 
-Use `data/blocklist.json` or `data/blocklist.csv` for your own moderation, and verify entries independently. To add or cross-check an account, open a pull request or an issue with links to public posts and a factual description. For a false positive, open an appeal issue or a removal pull request. Confirmed errors are removed from both data files within 24–48 hours after verification. Do not post personal information or contact details, and do not use this list to harass anyone.
+Use `data/blocklist.json` or `data/blocklist.csv` for your own moderation, and verify entries independently. To add or cross-check an account, open a pull request or an issue with links to public posts and a factual description. Before opening a pull request, run `python3 scripts/validate.py` (Python 3 standard library only); GitHub Actions runs the same check on every pull request. For a false positive, open an appeal issue or a removal pull request. Confirmed errors are removed from both data files within 24–48 hours after verification. Do not post personal information or contact details, and do not use this list to harass anyone.
 
 ## License
 
