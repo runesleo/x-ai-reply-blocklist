@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name X AI Reply Blocker
 // @namespace https://github.com/runesleo/x-ai-reply-blocklist
-// @version 1.0.1
+// @version 1.0.2
 // @description 在 X 帖子详情页本地折叠公开名单中账号的回复，可逐条展开。
 // @match https://x.com/*
 // @run-at document-idle
@@ -83,7 +83,23 @@ const replyBlocklist = [
   ["MrWhich01","2047525874447388672"],
   ["freestyle_error","348797033"],
   ["SunspotAlgo","1927269319601209344"],
-  ["ccllccllcl","885395762506375168"]
+  ["ccllccllcl","885395762506375168"],
+  ["gill_erica82805","2054042603935383552"],
+  ["wikiva","340749238"],
+  ["jadengaojy","2100469904222859265"],
+  ["TtaoTtao04","2114415478407933952"],
+  ["Doseja777","1793258453311397890"],
+  ["xAshleyGonzhwae","2060266806443417607"],
+  ["WestlandMIWatch","1023109416"],
+  ["KurtzWhitn7966","2054818782745444354"],
+  ["MdImtiy29932316","1093030796019982336"],
+  ["karinasnetko222","832669387718946817"],
+  ["hongchuang","103289742"],
+  ["217dmax","1240091607006941185"],
+  ["ManojRa87454379","1009736393931853825"],
+  ["9ClareTempleton","2057074593287086081"],
+  ["ElianoB78928","1924902096039772161"],
+  ["gronda_lino","1916372462"]
 ];
 
 function createReplyFilter(accounts) {
