@@ -87,16 +87,26 @@ FULLWIDTH_TO_ASCII[0x3000] = 0x20
 
 _BEFORE = r"(?<![A-Za-z0-9_])"
 _AFTER = r"(?![A-Za-z0-9_])"
-_JOIN = r"\ufe0f?\s*(?:号码|号|账号|群号|群|频道|ID)?\s*(?:为|是)?\s*"
-_OPEN = r"[(\[【「『《〔<]?\s*"
-_ID = r"[A-Za-z0-9][A-Za-z0-9_-]{4,31}"
-_DATE_AHEAD = r"(?![\s().-]*[0-9]{4}-[0-9]{1,2}-[0-9]{1,2})"
+_BRACKET = r"""[(\[【「『《〔<"'“‘]"""
+# Every \s* below directly follows a required token. Stacking optional \s*
+# makes a keyword followed by many spaces backtrack exponentially.
+_SUFFIX = r"\ufe0f?(?:\s*(?:号码|号|账号|群号|群|频道|ID))?(?:\s*(?:为|是))?"
+_SEP = rf"\s*(?::\s*)?(?:{_BRACKET}\s*)?"
+_NOT_DATE = r"(?![0-9]{4}-[0-9]{1,2}-[0-9]{1,2})"
+# A bare five-digit number before 人 or 名 is a member count, as in "群（12000 人）".
+# IDs followed by words such as 名额 or 人工客服 still count.
+_NOT_COUNT = r"(?!(?<=(?<![A-Za-z0-9_-])[0-9]{5})\s*[人名])"
+_ID = rf"{_NOT_DATE}[A-Za-z0-9][A-Za-z0-9_-]{{4,31}}(?![A-Za-z0-9_-]){_NOT_COUNT}"
 # A word after a Chinese keyword counts as a value unless it names a platform,
 # as in "微信 Telegram 等联系方式".
-_VALUE = rf":?\s*{_OPEN}@?(?!(?:wechat|weixin|telegram|whatsapp|discord|twitter){_AFTER}){_ID}"
+_VALUE = rf"{_SUFFIX}{_SEP}@?(?!(?:wechat|weixin|telegram|whatsapp|discord|twitter){_AFTER}){_ID}"
 # After a Latin keyword the value needs ':', '@', a digit or '_', so English
 # prose such as "Telegram channel" is not flagged.
-_STRICT_VALUE = rf"(?::\s*{_OPEN}@?{_ID}|{_OPEN}@{_ID}|{_OPEN}(?=[A-Za-z0-9_-]*[0-9_]){_ID})"
+_STRICT_VALUE = (
+    rf"{_SUFFIX}(?:\s*:\s*(?:{_BRACKET}\s*)?@?{_ID}"
+    rf"|\s*(?:{_BRACKET}\s*)?@{_ID}"
+    rf"|\s*(?:{_BRACKET}\s*)?(?=[A-Za-z0-9_-]{{0,31}}[0-9_]){_ID})"
+)
 
 CONTACT_PATTERNS = {
     "email address": [
@@ -104,31 +114,37 @@ CONTACT_PATTERNS = {
     ],
     "phone number": [
         r"(?<![0-9])(?:\+?86[\s-]?)?1[3-9][0-9](?:[\s-]?[0-9]{4}){2}(?![0-9])",
-        rf"(?<![0-9A-Za-z])\+[1-9]{_DATE_AHEAD}(?:[\s().-]{{0,2}}[0-9]){{7,14}}(?![0-9])",
-        rf"(?:电话|手机|📞|☎|{_BEFORE}(?:tel|phone|whatsapp){_AFTER}){_JOIN}:?\s*{_OPEN}"
-        rf"{_DATE_AHEAD}\+?[0-9](?:[\s().-]{{0,2}}[0-9]){{6,}}",
+        r"(?<![0-9A-Za-z])\+[1-9](?![\s().-]*[0-9]{4}-[0-9]{1,2}-[0-9]{1,2})"
+        r"(?:[\s().-]{0,2}[0-9]){7,14}(?![0-9])",
+        rf"(?:电话|手机|📞|☎|{_BEFORE}(?:tel|phone|whatsapp){_AFTER}){_SUFFIX}{_SEP}"
+        rf"{_NOT_DATE}\+?[0-9](?:[\s().-]{{0,2}}[0-9]){{6,}}",
     ],
     "QQ number": [
-        rf"(?:扣扣|企鹅|🐧|{_BEFORE}q{{1,2}}(?![A-Za-z_])){_JOIN}:?\s*{_OPEN}"
-        r"[1-9][0-9]{4,11}(?![0-9])",
+        rf"(?:扣扣|企鹅|🐧|{_BEFORE}q{{1,2}}(?![A-Za-z_])){_SUFFIX}{_SEP}"
+        rf"[1-9][0-9]{{4,11}}(?![0-9]){_NOT_COUNT}",
     ],
     "WeChat ID": [
-        rf"(?:微信|威信|薇信|徽信|v信|绿泡泡|(?:加|\+|➕)\s*v{_AFTER}){_JOIN}{_VALUE}",
-        rf"{_BEFORE}(?:wechat|weixin|vx|wx){_AFTER}{_JOIN}{_STRICT_VALUE}",
+        rf"(?:微信|威信|薇信|徽信|v信|绿泡泡|(?:加|\+|➕)\s*v{_AFTER}){_VALUE}",
+        rf"{_BEFORE}(?:wechat|weixin|vx|wx){_AFTER}{_STRICT_VALUE}",
     ],
     "Telegram handle or link": [
         r"(?<![A-Za-z0-9.-])(?:t|telegram)\.(?:me|dog)/[A-Za-z0-9_+]",
         r"tg://",
-        rf"(?:电报|飞机|✈){_JOIN}{_VALUE}",
-        rf"{_BEFORE}(?:telegram|tg){_AFTER}{_JOIN}{_STRICT_VALUE}",
+        rf"(?:电报|飞机|✈){_VALUE}",
+        rf"{_BEFORE}(?:telegram|tg){_AFTER}{_STRICT_VALUE}",
     ],
     "invite code or referral link": [
-        rf"(?:邀请码|推荐码|返佣码|注册码|优惠码){_JOIN}{_VALUE}",
+        rf"(?:邀请码|推荐码|返佣码|注册码|优惠码){_VALUE}",
         rf"{_BEFORE}(?:invite|invitation|referral|ref|promo|affiliate)[\s_-]?"
-        rf"(?:code|id){_AFTER}{_JOIN}{_STRICT_VALUE}",
+        rf"(?:code|id){_AFTER}{_STRICT_VALUE}",
         r"[?&](?:ref|r|rcode|code|invite|inviter|invitation|referral|referrer"
         r"|aff|affiliate|promo|clac|vip|channel)(?:_?(?:code|id))?=",
         r"/(?:invite|invitation|referral|ref|join|signup|register)/[A-Za-z0-9_-]{4,}",
+    ],
+    "link": [
+        r"https?://|www\.",
+        r"(?<![A-Za-z0-9_.@-])(?:[A-Za-z0-9-]+\.)+"
+        r"(?:com|net|org|io|ly|cn|me|ee|co|gg|app|xyz|vip|top|cc|info|link)/[^\s/]",
     ],
 }
 CONTACT_PATTERNS = {
@@ -137,14 +153,29 @@ CONTACT_PATTERNS = {
 }
 NAME_RE = re.compile(r"[A-Za-z0-9_]{1,40}")
 CONTACT_HINT = (
-    "Do not store contact details or invite codes. Describe them without the value, "
-    "e.g. 「与另外 2 个账号共用同一公开简介联系方式」 (see README.md)."
+    "Free text must not contain contact details, invite codes or links. Describe them without "
+    "the value, e.g. 「与另外 2 个账号共用同一公开简介联系方式」, and put evidence links in "
+    "evidence_urls (see README.md)."
 )
 
 
+def contact_spans(text):
+    """Return {kind: [(start, end), ...]} for substrings that look like contact details."""
+    text = text.translate(FULLWIDTH_TO_ASCII)
+    found = {}
+    for kind, pattern in CONTACT_PATTERNS.items():
+        spans = [match.span() for match in pattern.finditer(text)]
+        if spans:
+            found[kind] = spans
+    return found
+
+
 def show_names(names):
-    """Field names for messages; anything that is not a plain identifier stays hidden."""
-    return ", ".join(name if NAME_RE.fullmatch(name) else "<non-identifier>" for name in names)
+    """Field names for messages; names that are not plain identifiers or look like contact details stay hidden."""
+    return ", ".join(
+        name if NAME_RE.fullmatch(name) and not contact_spans(name) else "<hidden name>"
+        for name in names
+    )
 
 
 def reject_duplicate_keys(pairs):
@@ -488,20 +519,28 @@ def check_parity(accounts, data_rows, errors):
 
 
 def iter_strings(value, path):
-    if isinstance(value, str):
-        yield path, value
-    elif isinstance(value, dict):
-        for key, item in value.items():
-            yield from iter_strings(item, f"{path}.{key}")
-    elif isinstance(value, list):
-        for index, item in enumerate(value):
-            yield from iter_strings(item, f"{path}[{index}]")
+    """Yield (label, text) for every string and object key in value, without recursion."""
+    stack = [(path, value)]
+    while stack:
+        path, value = stack.pop()
+        if isinstance(value, str):
+            yield path, value
+        elif isinstance(value, dict):
+            for key, item in reversed(list(value.items())):
+                label = f"{path}.{show_names([key])}"
+                stack.append((label, item))
+                stack.append((f"{label} (field name)", key))
+        elif isinstance(value, list):
+            for index, item in reversed(list(enumerate(value))):
+                stack.append((f"{path}[{index}]", item))
 
 
 def json_free_text(document):
     for key, value in document.items():
+        label = f"{JSON_NAME} {show_names([key])}"
+        yield f"{label} (field name)", key
         if key != "accounts" or not isinstance(value, list):
-            yield from iter_strings(value, f"{JSON_NAME} {key}")
+            yield from iter_strings(value, label)
             continue
         for index, account in enumerate(value):
             where = account_label(index, account)
@@ -509,8 +548,10 @@ def json_free_text(document):
                 yield from iter_strings(account, where)
                 continue
             for field, item in account.items():
+                label = f"{where} {show_names([field])}"
+                yield f"{label} (field name)", field
                 if field not in STRUCTURED_FIELDS:
-                    yield from iter_strings(item, f"{where} {field}")
+                    yield from iter_strings(item, label)
 
 
 def csv_free_text(data_rows):
@@ -529,12 +570,10 @@ def check_contact_details(document, data_rows, errors):
         texts.extend(csv_free_text(data_rows))
     found = 0
     for where, text in texts:
-        text = text.translate(FULLWIDTH_TO_ASCII)
-        for kind, pattern in CONTACT_PATTERNS.items():
-            spans = [f"{m.start() + 1}-{m.end()}" for m in pattern.finditer(text)]
-            if spans:
-                found += 1
-                errors.append(f"{where}: looks like a raw {kind} at characters {', '.join(spans)}")
+        for kind, spans in contact_spans(text).items():
+            found += 1
+            positions = ", ".join(f"{start + 1}-{end}" for start, end in spans)
+            errors.append(f"{where}: looks like a raw {kind} at characters {positions}")
     return found
 
 
@@ -571,4 +610,8 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except RecursionError:
+        print(f"{JSON_NAME}: values are nested too deeply to check", file=sys.stderr)
+        sys.exit(1)
