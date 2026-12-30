@@ -18,3 +18,16 @@ jobs:
           persist-credentials: false
       - name: Validate data/blocklist.json and data/blocklist.csv
         run: python3 scripts/validate.py
+
+  extension:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Check that the extension and userscript lists match data/blocklist.json
+        run: npm test

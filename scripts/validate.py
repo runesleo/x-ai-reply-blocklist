@@ -66,7 +66,7 @@ TOTALS_FIELDS = (
 
 # Batch 1 was recorded with X's username-free /i/web/status/ permalinks. Later
 # batches must use x.com/<username>/status/<id> so the author can be checked.
-LEGACY_PERMALINK_BATCHES = {"2026-12-30-v1"}
+LEGACY_PERMALINK_BATCHES = ("2026-12-30-v1",)
 
 USERNAME_RE = re.compile(r"[A-Za-z0-9_]{1,15}")
 USER_ID_RE = re.compile(r"[1-9][0-9]*")
@@ -80,43 +80,52 @@ EVIDENCE_URL_RE = re.compile(
 # can look like QQ numbers or handles, so the contact patterns skip them.
 STRUCTURED_FIELDS = ("username", "user_id", "evidence_urls")
 
+# Full-width forms and the ideographic space map one-to-one onto ASCII, so
+# match positions in the normalized text still point into the original.
+FULLWIDTH_TO_ASCII = {code: code - 0xFEE0 for code in range(0xFF01, 0xFF5F)}
+FULLWIDTH_TO_ASCII[0x3000] = 0x20
+
 _BEFORE = r"(?<![A-Za-z0-9_])"
 _AFTER = r"(?![A-Za-z0-9_])"
-_JOIN = r"\s*(?:号码|号|账号|群号|群|频道|ID)?\s*(?:为|是)?\s*"
-_ID = r"[A-Za-z0-9][A-Za-z0-9_-]{3,31}"
-_VALUE = rf"[:：@＠]?\s*[@＠]?{_ID}"
+_JOIN = r"\ufe0f?\s*(?:号码|号|账号|群号|群|频道|ID)?\s*(?:为|是)?\s*"
+_OPEN = r"[(\[【「『《〔<]?\s*"
+_ID = r"[A-Za-z0-9][A-Za-z0-9_-]{4,31}"
+_DATE_AHEAD = r"(?![\s().-]*[0-9]{4}-[0-9]{1,2}-[0-9]{1,2})"
+# A word after a Chinese keyword counts as a value unless it names a platform,
+# as in "微信 Telegram 等联系方式".
+_VALUE = rf":?\s*{_OPEN}@?(?!(?:wechat|weixin|telegram|whatsapp|discord|twitter){_AFTER}){_ID}"
 # After a Latin keyword the value needs ':', '@', a digit or '_', so English
 # prose such as "Telegram channel" is not flagged.
-_STRICT_VALUE = rf"(?:[:：@＠]\s*[@＠]?{_ID}|(?=[A-Za-z0-9_-]*[0-9_]){_ID})"
+_STRICT_VALUE = rf"(?::\s*{_OPEN}@?{_ID}|{_OPEN}@{_ID}|{_OPEN}(?=[A-Za-z0-9_-]*[0-9_]){_ID})"
 
 CONTACT_PATTERNS = {
     "email address": [
-        r"[A-Za-z0-9._%+-]+[@＠][A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}",
+        r"[A-Za-z0-9._%+-]{1,64}@[A-Za-z0-9-]{1,63}(?:\.[A-Za-z0-9-]{1,63})*\.[A-Za-z]{2,24}",
     ],
     "phone number": [
         r"(?<![0-9])(?:\+?86[\s-]?)?1[3-9][0-9](?:[\s-]?[0-9]{4}){2}(?![0-9])",
-        r"(?<![0-9A-Za-z])\+[1-9](?:[\s().-]{0,2}[0-9]){7,14}(?![0-9])",
-        rf"(?:电话|手机|{_BEFORE}(?:tel|phone|whatsapp){_AFTER}){_JOIN}"
-        r"[:：]?\s*\+?[0-9](?:[\s().-]{0,2}[0-9]){6,}",
+        rf"(?<![0-9A-Za-z])\+[1-9]{_DATE_AHEAD}(?:[\s().-]{{0,2}}[0-9]){{7,14}}(?![0-9])",
+        rf"(?:电话|手机|📞|☎|{_BEFORE}(?:tel|phone|whatsapp){_AFTER}){_JOIN}:?\s*{_OPEN}"
+        rf"{_DATE_AHEAD}\+?[0-9](?:[\s().-]{{0,2}}[0-9]){{6,}}",
     ],
     "QQ number": [
-        rf"(?:扣扣|企鹅|{_BEFORE}q{{1,2}}(?![A-Za-z_])){_JOIN}"
-        r"[:：]?\s*[1-9][0-9]{4,11}(?![0-9])",
+        rf"(?:扣扣|企鹅|🐧|{_BEFORE}q{{1,2}}(?![A-Za-z_])){_JOIN}:?\s*{_OPEN}"
+        r"[1-9][0-9]{4,11}(?![0-9])",
     ],
     "WeChat ID": [
-        rf"(?:微信|威信|薇信|徽信|v信|绿泡泡|加\s*v{_AFTER}){_JOIN}{_VALUE}",
+        rf"(?:微信|威信|薇信|徽信|v信|绿泡泡|(?:加|\+|➕)\s*v{_AFTER}){_JOIN}{_VALUE}",
         rf"{_BEFORE}(?:wechat|weixin|vx|wx){_AFTER}{_JOIN}{_STRICT_VALUE}",
     ],
     "Telegram handle or link": [
         r"(?<![A-Za-z0-9.-])(?:t|telegram)\.(?:me|dog)/[A-Za-z0-9_+]",
         r"tg://",
-        rf"(?:电报|飞机){_JOIN}{_VALUE}",
+        rf"(?:电报|飞机|✈){_JOIN}{_VALUE}",
         rf"{_BEFORE}(?:telegram|tg){_AFTER}{_JOIN}{_STRICT_VALUE}",
     ],
     "invite code or referral link": [
-        rf"(?:邀请码|推荐码|返佣码|注册码|优惠码|邀请链接|推广链接|注册链接){_JOIN}{_VALUE}",
+        rf"(?:邀请码|推荐码|返佣码|注册码|优惠码){_JOIN}{_VALUE}",
         rf"{_BEFORE}(?:invite|invitation|referral|ref|promo|affiliate)[\s_-]?"
-        rf"(?:code|id|link){_AFTER}{_JOIN}{_STRICT_VALUE}",
+        rf"(?:code|id){_AFTER}{_JOIN}{_STRICT_VALUE}",
         r"[?&](?:ref|r|rcode|code|invite|inviter|invitation|referral|referrer"
         r"|aff|affiliate|promo|clac|vip|channel)(?:_?(?:code|id))?=",
         r"/(?:invite|invitation|referral|ref|join|signup|register)/[A-Za-z0-9_-]{4,}",
@@ -126,30 +135,42 @@ CONTACT_PATTERNS = {
     kind: re.compile("|".join(f"(?:{p})" for p in patterns), re.IGNORECASE)
     for kind, patterns in CONTACT_PATTERNS.items()
 }
+NAME_RE = re.compile(r"[A-Za-z0-9_]{1,40}")
 CONTACT_HINT = (
     "Do not store contact details or invite codes. Describe them without the value, "
     "e.g. 「与另外 2 个账号共用同一公开简介联系方式」 (see README.md)."
 )
 
 
+def show_names(names):
+    """Field names for messages; anything that is not a plain identifier stays hidden."""
+    return ", ".join(name if NAME_RE.fullmatch(name) else "<non-identifier>" for name in names)
+
+
 def reject_duplicate_keys(pairs):
     result = {}
     for key, value in pairs:
         if key in result:
-            raise ValueError(f"duplicate key {key!r}")
+            raise ValueError(f"duplicate key {show_names([key])}")
         result[key] = value
     return result
 
 
 def load_json(errors):
+    """Return the top-level JSON object, or None after recording why it is unusable."""
     try:
         with JSON_PATH.open(encoding="utf-8") as f:
-            return json.load(f, object_pairs_hook=reject_duplicate_keys)
+            document = json.load(f, object_pairs_hook=reject_duplicate_keys)
     except (OSError, UnicodeDecodeError) as exc:
         errors.append(f"{JSON_NAME}: cannot read file: {exc}")
-    except ValueError as exc:
+        return None
+    except (ValueError, RecursionError) as exc:
         errors.append(f"{JSON_NAME}: invalid JSON: {exc}")
-    return None
+        return None
+    if not isinstance(document, dict):
+        errors.append(f"{JSON_NAME}: the top level must be an object")
+        return None
+    return document
 
 
 def load_csv(errors):
@@ -211,9 +232,6 @@ def dump(value):
 
 def check_document(document, errors):
     """Check the JSON document and return its account list, or None."""
-    if not isinstance(document, dict):
-        errors.append(f"{JSON_NAME}: the top level must be an object")
-        return None
     for key in TOP_LEVEL_FIELDS:
         if key not in document:
             errors.append(f"{JSON_NAME}: missing top-level field {key!r}")
@@ -247,7 +265,7 @@ def check_accounts(accounts, errors):
         if missing:
             errors.append(f"{where}: missing field(s): {', '.join(missing)}")
         if unknown:
-            errors.append(f"{where}: unknown field(s): {', '.join(unknown)}")
+            errors.append(f"{where}: unknown field(s): {show_names(unknown)}")
 
         username = account.get("username")
         if not is_valid_username(username):
@@ -327,25 +345,31 @@ def check_totals(totals, accounts, errors):
     rows = [account for account in accounts if isinstance(account, dict)]
     verified = sum(1 for account in rows if account.get("verified") is True)
 
-    def count(field):
-        return dict(Counter(a[field] for a in rows if isinstance(a.get(field), str)))
+    # Only valid values are counted, so messages never repeat free text from a bad row.
+    def count(field, is_valid):
+        return dict(Counter(a[field] for a in rows if is_valid(a.get(field))))
 
     expected = {
         "accounts": len(accounts),
         "verified_accounts": verified,
-        "by_batch": count("batch"),
-        "by_category": count("category"),
-        "by_source": count("source"),
-        "by_status": count("status"),
+        "by_batch": count("batch", lambda value: parse_batch(value) is not None),
+        "by_category": count("category", lambda value: value in CATEGORIES),
+        "by_source": count("source", lambda value: value in SOURCES),
+        "by_status": count("status", lambda value: value in STATUSES),
     }
     unknown = sorted(set(totals) - set(TOTALS_FIELDS))
     if unknown:
-        errors.append(f"{where}: unknown field(s): {', '.join(unknown)}")
+        errors.append(f"{where}: unknown field(s): {show_names(unknown)}")
     for key, want in expected.items():
+        found = totals.get(key)
         if key not in totals:
             errors.append(f"{where}.{key} is missing; expected {dump(want)}")
-        elif not same_counts(totals[key], want):
-            errors.append(f"{where}.{key} is {dump(totals[key])}, expected {dump(want)}")
+        elif same_counts(found, want):
+            continue
+        elif isinstance(want, int) and type(found) is int:
+            errors.append(f"{where}.{key} is {found}, expected {want}")
+        else:
+            errors.append(f"{where}.{key} does not match the accounts; expected {dump(want)}")
 
     share = verified / len(accounts) if accounts else 0
     found = totals.get("verified_share")
@@ -353,8 +377,9 @@ def check_totals(totals, accounts, errors):
     if "verified_share" not in totals:
         errors.append(f"{where}.verified_share is missing; expected {round(share, 4)}")
     elif not (is_number(found) and abs(found - share) <= 0.00005 + 1e-9):
+        shown = dump(found) if is_number(found) else "not a number"
         errors.append(
-            f"{where}.verified_share is {dump(found)}, expected {round(share, 4)} "
+            f"{where}.verified_share is {shown}, expected {round(share, 4)} "
             "(verified_accounts / accounts)"
         )
 
@@ -435,11 +460,13 @@ def csv_form(value):
 
 def check_parity(accounts, data_rows, errors):
     if len(data_rows) != len(accounts):
-        json_names = {a.get("username") for a in accounts if isinstance(a, dict)}
-        csv_names = {row[0] for _, row in data_rows}
+        json_names = {
+            a["username"] for a in accounts if isinstance(a, dict) and is_valid_username(a.get("username"))
+        }
+        csv_names = {row[0] for _, row in data_rows if is_valid_username(row[0])}
         message = f"{CSV_NAME} has {len(data_rows)} rows but {JSON_NAME} has {len(accounts)} accounts"
-        only_json = sorted(n for n in json_names - csv_names if is_valid_username(n))
-        only_csv = sorted(n for n in csv_names - json_names if is_valid_username(n))
+        only_json = sorted(json_names - csv_names)
+        only_csv = sorted(csv_names - json_names)
         if only_json:
             message += f"; only in JSON: {', '.join('@' + n for n in only_json)}"
         if only_csv:
@@ -502,6 +529,7 @@ def check_contact_details(document, data_rows, errors):
         texts.extend(csv_free_text(data_rows))
     found = 0
     for where, text in texts:
+        text = text.translate(FULLWIDTH_TO_ASCII)
         for kind, pattern in CONTACT_PATTERNS.items():
             spans = [f"{m.start() + 1}-{m.end()}" for m in pattern.finditer(text)]
             if spans:
@@ -519,6 +547,8 @@ def main():
     if accounts is not None and data_rows is not None:
         check_parity(accounts, data_rows, errors)
     contact_details = check_contact_details(document, data_rows, errors)
+    if not errors and (accounts is None or data_rows is None):
+        errors.append("validator bug: the data files could not be fully checked")
 
     if errors:
         for error in errors:
