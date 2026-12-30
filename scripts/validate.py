@@ -93,7 +93,9 @@ _BRACKET = r"""[(\[【「『《〔<"'“‘]"""
 _SUFFIX = r"\ufe0f?(?:\s*(?:号码|号|账号|群号|群|频道|ID))?(?:\s*(?:为|是))?"
 _SEP = rf"\s*(?::\s*)?(?:{_BRACKET}\s*)?"
 _NOT_DATE = r"(?![0-9]{4}-[0-9]{1,2}-[0-9]{1,2})"
-_NOT_COUNT = r"(?!\s*[人名])"
+# A bare five-digit number before 人 or 名 is a member count, as in "群（12000 人）".
+# IDs followed by words such as 名额 or 人工客服 still count.
+_NOT_COUNT = r"(?!(?<=(?<![A-Za-z0-9_-])[0-9]{5})\s*[人名])"
 _ID = rf"{_NOT_DATE}[A-Za-z0-9][A-Za-z0-9_-]{{4,31}}(?![A-Za-z0-9_-]){_NOT_COUNT}"
 # A word after a Chinese keyword counts as a value unless it names a platform,
 # as in "微信 Telegram 等联系方式".
@@ -103,7 +105,7 @@ _VALUE = rf"{_SUFFIX}{_SEP}@?(?!(?:wechat|weixin|telegram|whatsapp|discord|twitt
 _STRICT_VALUE = (
     rf"{_SUFFIX}(?:\s*:\s*(?:{_BRACKET}\s*)?@?{_ID}"
     rf"|\s*(?:{_BRACKET}\s*)?@{_ID}"
-    rf"|\s*(?:{_BRACKET}\s*)?(?=[A-Za-z0-9_-]*[0-9_]){_ID})"
+    rf"|\s*(?:{_BRACKET}\s*)?(?=[A-Za-z0-9_-]{{0,31}}[0-9_]){_ID})"
 )
 
 CONTACT_PATTERNS = {
@@ -141,6 +143,8 @@ CONTACT_PATTERNS = {
     ],
     "link": [
         r"https?://|www\.",
+        r"(?<![A-Za-z0-9_.@-])(?:[A-Za-z0-9-]+\.)+"
+        r"(?:com|net|org|io|ly|cn|me|ee|co|gg|app|xyz|vip|top|cc|info|link)/[^\s/]",
     ],
 }
 CONTACT_PATTERNS = {
