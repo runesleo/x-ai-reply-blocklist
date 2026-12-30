@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "batch": 1,
+  "batch": 2,
   "updated_date": "2026-12-30",
   "observed_date": "2026-12-30",
   "timezone": "Asia/Shanghai",
@@ -28,7 +28,9 @@
         "https://x.com/i/web/status/2137874180008005689",
         "https://x.com/i/web/status/2138121915164242178",
         "https://x.com/i/web/status/2138128634858901748"
-      ]
+      ],
+      "batch": "2026-12-30-v1",
+      "source": "runes_leo_replies"
     },
     {
       "username": "lololsiyuan",
@@ -43,7 +45,9 @@
         "https://x.com/i/web/status/2137700493174706655",
         "https://x.com/i/web/status/2138111740303077796",
         "https://x.com/i/web/status/2138113935903764860"
-      ]
+      ],
+      "batch": "2026-12-30-v1",
+      "source": "runes_leo_replies"
     },
     {
       "username": "Onur69881335",
@@ -58,7 +62,9 @@
         "https://x.com/i/web/status/2137766911077433705",
         "https://x.com/i/web/status/2137376923130962208",
         "https://x.com/i/web/status/2137533580112974169"
-      ]
+      ],
+      "batch": "2026-12-30-v1",
+      "source": "runes_leo_replies"
     },
     {
       "username": "farrelaf07",
@@ -72,7 +78,9 @@
         "https://x.com/i/web/status/2137573715152159021",
         "https://x.com/i/web/status/2137543121751953442",
         "https://x.com/i/web/status/2138005271243030825"
-      ]
+      ],
+      "batch": "2026-12-30-v1",
+      "source": "runes_leo_replies"
     },
     {
       "username": "daenbnb",
@@ -86,7 +94,9 @@
         "https://x.com/i/web/status/2138126855165411678",
         "https://x.com/i/web/status/2138126583638663236",
         "https://x.com/i/web/status/2138128789834178839"
-      ]
+      ],
+      "batch": "2026-12-30-v1",
+      "source": "runes_leo_replies"
     },
     {
       "username": "ori_526kv",
@@ -100,7 +110,9 @@
         "https://x.com/i/web/status/2138106219575345231",
         "https://x.com/i/web/status/2138121441291743454",
         "https://x.com/i/web/status/2138128171702927509"
-      ]
+      ],
+      "batch": "2026-12-30-v1",
+      "source": "runes_leo_replies"
     },
     {
       "username": "dfdsvc6",
@@ -114,7 +126,9 @@
         "https://x.com/i/web/status/2138100545789243754",
         "https://x.com/i/web/status/2138121501177942268",
         "https://x.com/i/web/status/2138127987916652549"
-      ]
+      ],
+      "batch": "2026-12-30-v1",
+      "source": "runes_leo_replies"
     },
     {
       "username": "Jennife80677612",
@@ -128,7 +142,9 @@
         "https://x.com/i/web/status/2138091486423949661",
         "https://x.com/i/web/status/2138121882692141387",
         "https://x.com/i/web/status/2138128210353078349"
-      ]
+      ],
+      "batch": "2026-12-30-v1",
+      "source": "runes_leo_replies"
     },
     {
       "username": "wangpwi",
@@ -145,7 +161,9 @@
         "https://x.com/i/web/status/2138002839859339325",
         "https://x.com/i/web/status/2138002848428274166",
         "https://x.com/i/web/status/2138002855969587274"
-      ]
+      ],
+      "batch": "2026-12-30-v1",
+      "source": "runes_leo_replies"
     },
     {
       "username": "zhoukang258",
@@ -167,7 +185,9 @@
         "https://x.com/i/web/status/2138120797713809819",
         "https://x.com/i/web/status/2138120832992133454",
         "https://x.com/i/web/status/2138120871567094071"
-      ]
+      ],
+      "batch": "2026-12-30-v1",
+      "source": "runes_leo_replies"
     },
     {
       "username": "yingyoujingyou",
@@ -192,7 +212,9 @@
         "https://x.com/i/web/status/2138126716426232173",
         "https://x.com/i/web/status/2138127295772840397",
         "https://x.com/i/web/status/2138127971731026418"
-      ]
+      ],
+      "batch": "2026-12-30-v1",
+      "source": "runes_leo_replies"
     },
     {
       "username": "Jennifer4vnr",
@@ -206,7 +228,773 @@
         "https://x.com/i/web/status/2137757935484956780",
         "https://x.com/i/web/status/2137547267704054254",
         "https://x.com/i/web/status/2138067832302964862"
-      ]
+      ],
+      "batch": "2026-12-30-v1",
+      "source": "runes_leo_replies"
+    },
+    {
+      "username": "OlogyAbby66558",
+      "user_id": "2054822757058093056",
+      "category": "ai_generation_trace_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-27 08:28（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。抽查其最近 25 条回复，时间跨度约 128.1 小时，回复了 18 个不同账号，多为无标点短评。在 @runes_leo 的帖子下留过 5 条回复。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/OlogyAbby66558/status/2136982629664637125",
+        "https://x.com/OlogyAbby66558/status/2135382083702862158",
+        "https://x.com/OlogyAbby66558/status/2135632551155015691",
+        "https://x.com/OlogyAbby66558/status/2136267479785824714",
+        "https://x.com/OlogyAbby66558/status/2137937844060786867",
+        "https://x.com/OlogyAbby66558/status/2138093703197520297"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "runes_leo_replies"
+    },
+    {
+      "username": "1YvetteHarrcqqc",
+      "user_id": "2059391894204100608",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-29 09:03（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣。抽查其最近 25 条回复，时间跨度约 125.2 小时，回复了 24 个不同账号，多为无标点短评。在 @runes_leo 的帖子下留过 1 条回复。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/1YvetteHarrcqqc/status/2137716008429469937",
+        "https://x.com/1YvetteHarrcqqc/status/2136404483123069367",
+        "https://x.com/1YvetteHarrcqqc/status/2138047060503114100",
+        "https://x.com/1YvetteHarrcqqc/status/2138132128584048945"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "runes_leo_replies"
+    },
+    {
+      "username": "zengquanhong",
+      "user_id": "835058892",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-29 08:00（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/zengquanhong/status/2137700362522149336"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Tammyueb",
+      "user_id": "2069930294833000450",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-28 12:59（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Tammyueb/status/2137413025388761325"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Tracynobd",
+      "user_id": "2070230312538263552",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-28 07:40（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Tracynobd/status/2137332729176064112"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "0BetseyFierro",
+      "user_id": "2058920996170555392",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-28 00:15（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/0BetseyFierro/status/2137220754068623615"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "3kgt81",
+      "user_id": "979799863167766528",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-27 08:05（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/3kgt81/status/2136976650491617461"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Sarahlmkbbx",
+      "user_id": "2070135524900196352",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-22 23:43（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Sarahlmkbbx/status/2135400858984808450"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Tammyacsp",
+      "user_id": "2069956521450934272",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-22 06:54（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Tammyacsp/status/2135147013251711265"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "July52068",
+      "user_id": "831414362598318081",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-18 04:54（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/July52068/status/2133667287936962730"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "erearen2200",
+      "user_id": "1358216662114316288",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-17 15:59（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/erearen2200/status/2133472082646503908"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Amandakq8p",
+      "user_id": "2070097271631323136",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-28 15:11（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Amandakq8p/status/2137446352112226530"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "INyoFACE1120",
+      "user_id": "566032542",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-25 08:53（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/INyoFACE1120/status/2136264158782136330"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "fidanalizade4",
+      "user_id": "764328698",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-24 21:32（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/fidanalizade4/status/2136092734439965069"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "WhatMatters2",
+      "user_id": "1138153260",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-23 20:09（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/WhatMatters2/status/2135709388090274105"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Pradeep25594405",
+      "user_id": "1167001495255912449",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-23 15:30（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Pradeep25594405/status/2135639117816004950"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "raulneto15",
+      "user_id": "49794723",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-15 03:41（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/raulneto15/status/2132561552960270599"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "oCharlenePeeldi",
+      "user_id": "2058400638774427648",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-14 23:43（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/oCharlenePeeldi/status/2132501820626940052"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "iSaraPatterynvu",
+      "user_id": "2060381559446736900",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-13 02:56（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/iSaraPatterynvu/status/2131825576361209974"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "KRatleff79968",
+      "user_id": "2050459930931425280",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-12 19:54（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/KRatleff79968/status/2131719306836918518"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "lokeshkaturi",
+      "user_id": "130531109",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-10 08:55（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/lokeshkaturi/status/2130828650987843950"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "xLindseyWatjri4",
+      "user_id": "2060271151188680709",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-07 19:17（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/xLindseyWatjri4/status/2129898168506851645"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "xPyQuc8DV5dDTm9",
+      "user_id": "978541340832272385",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-03 17:56（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/xPyQuc8DV5dDTm9/status/2128428151361704132"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "connorlwg1",
+      "user_id": "2125170562708193280",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-03 12:37（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/connorlwg1/status/2128347774014116272"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Danuarta_wira23",
+      "user_id": "711377046170161153",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-02 00:15（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Danuarta_wira23/status/2127798729277325491"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "ShivamO43381419",
+      "user_id": "1243166259962957825",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-25 09:31（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/ShivamO43381419/status/2136273573471756360"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Cheezup",
+      "user_id": "72556091",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-25 08:37（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Cheezup/status/2136260050310299672"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "lnyambura2010",
+      "user_id": "1479870134",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-24 09:47（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/lnyambura2010/status/2135915171818176919"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Thanakr48382793",
+      "user_id": "1452325970329886726",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-23 21:11（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Thanakr48382793/status/2135724906482745661"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "KevinOB17809063",
+      "user_id": "814949494613831681",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-23 20:21（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/KevinOB17809063/status/2135712445448507855"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Ashley71009304",
+      "user_id": "1298769307783045120",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-20 16:08（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Ashley71009304/status/2134561569749012760"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "ShenlongTunes",
+      "user_id": "544801188",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-20 00:15（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/ShenlongTunes/status/2134321735159992760"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "0KarlaFord2cd1",
+      "user_id": "2058377508794347520",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-15 14:54（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/0KarlaFord2cd1/status/2132731064716337255"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "LMann33462",
+      "user_id": "2048894212507054080",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-12 19:26（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/LMann33462/status/2131712252059529385"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Kideux_",
+      "user_id": "4658433512",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-12 05:50（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Kideux_/status/2131507025846681880"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "tomoki84819462",
+      "user_id": "576993608",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-11 01:06（北京时间）的一条公开回复直接写出了生成评论所用的格式要求或思考过程（如限定 5–15 字、口语、无标点），属于把生成指令原样发到评论区的情况。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/tomoki84819462/status/2131072987600453987"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "kMarylandLiitor",
+      "user_id": "2060244775677087748",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-30 07:11（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/kMarylandLiitor/status/2138050307607457955"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "girdharsen32",
+      "user_id": "4304219493",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-30 05:21（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/girdharsen32/status/2138022716238164177"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "rohim29258054",
+      "user_id": "1060610192381894657",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-29 12:55（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/rohim29258054/status/2137774520119558448"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "ShivashekarM",
+      "user_id": "798807384957124608",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-29 08:49（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/ShivashekarM/status/2137712677539729578"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Brookemznv",
+      "user_id": "2069990909140238336",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-29 05:39（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Brookemznv/status/2137664708610314375"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Peterry68848500",
+      "user_id": "713982698327384064",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-29 02:30（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Peterry68848500/status/2137617109236809732"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "JordiCC2",
+      "user_id": "2231639106",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-28 20:03（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/JordiCC2/status/2137519857747013934"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Ivyptjm",
+      "user_id": "2069027877748686849",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-28 13:55（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Ivyptjm/status/2137427261276279160"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "JeffHelton5",
+      "user_id": "777215868350660608",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-28 10:31（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/JeffHelton5/status/2137375767201730962"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "rajeshk33485545",
+      "user_id": "1219664530357096454",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-28 08:59（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/rajeshk33485545/status/2137352786052268057"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "kaalubhai",
+      "user_id": "76961918",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-28 08:28（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/kaalubhai/status/2137344960869564503"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "dramitsaraf",
+      "user_id": "575099837",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-28 08:21（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/dramitsaraf/status/2137343200364990822"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "iCandiceMajkrza",
+      "user_id": "2058402250867793920",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-28 07:21（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/iCandiceMajkrza/status/2137328085880185123"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Jackiejpfs",
+      "user_id": "2070150947490144256",
+      "category": "associated_affiliate_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-28 04:33（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Jackiejpfs/status/2137285889248330201"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Drishty17",
+      "user_id": "874170963369250818",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-28 02:53（北京时间）的一条公开回复以 AI 助手的口吻拒绝为某条推文代写评论，并表示可以换个话题帮忙写，说明这条回复来自代写评论的生成流程。公开昵称推广交易所返佣。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Drishty17/status/2137260541186089246"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Velmora_7",
+      "user_id": "1459759839857737729",
+      "category": "associated_affiliate_replies",
+      "verified": true,
+      "evidence_summary": "2026-12-29 20:34（北京时间）的一条公开回复表示无法获取链接里的推文内容，请对方把原帖正文粘贴过来，再按要求生成评论，属于把生成环节的对话原样发到评论区的情况。公开昵称推广交易所返佣，并与名单中多个返佣账号共用同一公开简介联系方式。抽查其最近 25 条回复，时间跨度约 2.1 小时，回复了 19 个不同账号，多为无标点短评。在 @runes_leo 的帖子下留过 7 条回复。",
+      "added_date": "2026-12-30",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Velmora_7/status/2137889983436411136",
+        "https://x.com/Velmora_7/status/2136004037539688738",
+        "https://x.com/Velmora_7/status/2136069003231863261",
+        "https://x.com/Velmora_7/status/2136084351980859606",
+        "https://x.com/Velmora_7/status/2138135815297671356",
+        "https://x.com/Velmora_7/status/2138136562479124564"
+      ],
+      "batch": "2026-12-30-v2",
+      "source": "runes_leo_replies"
     }
-  ]
+  ],
+  "totals": {
+    "accounts": 64,
+    "verified_accounts": 9,
+    "verified_share": 0.1406,
+    "by_batch": {
+      "2026-12-30-v1": 12,
+      "2026-12-30-v2": 52
+    },
+    "by_category": {
+      "associated_affiliate_replies": 40,
+      "high_frequency_template_replies": 5,
+      "affiliate_promotional_replies": 18,
+      "ai_generation_trace_replies": 1
+    },
+    "by_source": {
+      "runes_leo_replies": 15,
+      "same_network_public_trace": 49
+    },
+    "by_status": {
+      "blocked_by_maintainer": 12,
+      "listed_not_blocked": 52
+    }
+  }
 }

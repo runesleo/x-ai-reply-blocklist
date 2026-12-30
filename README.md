@@ -2,7 +2,12 @@
 
 这个仓库记录 X 上疑似自动抢评、刷屏引流的公开账号，供大家核对不同评论区里的行为，并自行决定是否屏蔽或拉黑。
 
-第 1 期（2026-12-30）共 12 个账号，均已被维护者拉黑。维护者检查了 2026-12-28 21:30 至 2026-12-30 12:07（北京时间）发布的 15 条主帖，共收集到 31 条其他人的回复，其中 17 条（54.8%）来自这 12 个账号。这 12 个账号中有 8 个是蓝 V。补充样本和其他作者帖子下的回复只用于佐证，不计入上述统计。
+截至 2026-12-30 第 2 期，名单共 64 个账号，其中 9 个是蓝 V（14.1%）。
+
+- **第 1 期（12 个，维护者已拉黑）**：维护者检查了 2026-12-28 21:30 至 2026-12-30 12:07（北京时间）发布的 15 条主帖，共收集到 31 条其他人的回复，其中 17 条（54.8%）来自这 12 个账号。这 12 个账号中有 8 个是蓝 V。补充样本和其他作者帖子下的回复只用于佐证，不计入上述统计。
+- **第 2 期（新增 52 个，仅列入名单，维护者未对其执行拉黑）**：其中 3 个在 @runes_leo 更早的评论区出现过，另外 49 个来自同一批返佣推广账号在其他作者帖子下的公开回复。这 52 个账号都有一条公开回复直接露出了生成评论的痕迹：要么把生成评论的格式要求或思考过程原样发了出来（例如限定 5–15 字、口语、无标点），要么以 AI 助手的口吻拒绝为某条推文代写评论、并表示可以换个话题帮忙写。
+
+按来源统计：15 个来自 @runes_leo 评论区，49 个来自同批账号在其他作者帖子下的公开痕迹。
 
 ## 收录标准
 
@@ -10,7 +15,8 @@
 
 1. **高频或模板化评论**：短时间内向多个不同作者连续发送大量回复，或在不同主题下反复发送雷同、简短的复述和附和。回复很快或偶尔重复，单独不足以收录。
 2. **返佣推广伴随刷屏式评论**：公开昵称或简介持续推广返佣，同时在多个主题下发表雷同的短评。单纯推广返佣或使用 AI 写作，不足以收录。
-3. **关联推广账号**：多个账号在公开资料中使用相同的推广联系方式或高度相似的简介，各自发表雷同的短评，并且该账号本身留有相应的公开行为记录。
+3. **露出生成痕迹的回复**：账号的公开回复中直接出现了生成评论的指令、格式要求、思考过程，或以 AI 助手口吻拒绝代写并提议换话题代写。
+4. **关联推广账号**：多个账号在公开资料中使用相同的推广联系方式或高度相似的简介，各自发表雷同的短评，并且该账号本身留有相应的公开行为记录。
 
 以下情况不收录：
 
@@ -28,11 +34,13 @@
 | --- | --- |
 | `username` | 观察时的 X 用户名 |
 | `user_id` | X 数字用户 ID，以字符串保存，避免精度丢失；用户名变更后以此核对 |
-| `category` | `high_frequency_template_replies`（高频或模板化评论）、`associated_affiliate_replies`（关联返佣推广评论）、`affiliate_promotional_replies`（返佣推广评论） |
+| `category` | `high_frequency_template_replies`（高频或模板化评论）、`associated_affiliate_replies`（关联返佣推广评论）、`affiliate_promotional_replies`（返佣推广评论）、`ai_generation_trace_replies`（回复中露出生成痕迹） |
 | `verified` | 观察时该账号是否为 X 认证账号，**不表示**已经证明其使用自动化 |
 | `evidence_summary` | 公开行为摘要，时间均为北京时间（UTC+8） |
 | `added_date` | 加入名单的日期 |
-| `status` | `blocked_by_maintainer` 表示维护者已拉黑 |
+| `status` | `blocked_by_maintainer` 表示维护者已拉黑；`listed_not_blocked` 表示仅列入名单 |
+| `batch` | 加入批次，`2026-12-30-v1` 为第 1 期，`2026-12-30-v2` 为第 2 期 |
+| `source` | `runes_leo_replies` 表示在 @runes_leo 评论区出现过；`same_network_public_trace` 表示来自同批账号在其他作者帖子下的公开痕迹 |
 | `evidence_urls` | 部分公开回复的链接；CSV 中用空格分隔。原帖可能已被删除或无法查看，公开昵称和简介也可能已经改变 |
 
 ```python
@@ -77,7 +85,7 @@ for account in accounts:
 
 ## English summary
 
-This repository lists X accounts observed sending high-frequency or repetitive replies, sometimes alongside affiliate promotion. The first batch contains 12 accounts blocked by the maintainer on December 30, 2026. Entries are based on public behavior and do not prove that an account uses AI or identify its operator.
+This repository lists X accounts observed sending high-frequency or repetitive replies, sometimes alongside affiliate promotion. As of December 30, 2026, the list contains 64 accounts: the first batch of 12 accounts blocked by the maintainer, plus 52 accounts added in the second batch that are listed but not blocked by the maintainer. Most second-batch entries are included because a public reply exposed the comment-generation instructions or answered in the voice of an AI assistant. Entries are based on public behavior and do not prove that an account uses AI or identify its operator.
 
 Use `data/blocklist.json` or `data/blocklist.csv` for your own moderation, and verify entries independently. To add or cross-check an account, open a pull request or an issue with links to public posts and a factual description. For a false positive, open an appeal issue or a removal pull request. Confirmed errors are removed from both data files within 24–48 hours after verification. Do not post personal information or contact details, and do not use this list to harass anyone.
 
