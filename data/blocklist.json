@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "batch": 4,
-  "updated_date": "2026-12-30",
-  "observed_date": "2026-12-30",
+  "batch": 5,
+  "updated_date": "2026-12-31",
+  "observed_date": "2026-12-31",
   "timezone": "Asia/Shanghai",
   "sample": {
     "main_posts": 15,
@@ -1334,31 +1334,400 @@
       ],
       "batch": "2026-12-30-v4",
       "source": "same_network_public_trace"
+    },
+    {
+      "username": "Hannahhbdp",
+      "user_id": "2070111910742089728",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-31 17:13:00（北京时间）在 @runes_leo 评论区发表短评。公开昵称与简介均推广多家交易所返佣。抽查其 2026-12-23 13:00:39 至 2026-12-31 17:13:00（北京时间，约 196.2 小时）的 25 条帖子，其中 24 条为面向 14 个不同作者的短评。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Hannahhbdp/status/2138564065580712193",
+        "https://x.com/Hannahhbdp/status/2138563208206221537",
+        "https://x.com/Hannahhbdp/status/2138325133416935679"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "runes_leo_replies"
+    },
+    {
+      "username": "PrinceyGyadu",
+      "user_id": "3502889249",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-31 14:39:06（北京时间）在 @runes_leo 评论区发表短评。公开昵称推广手续费返佣。抽查其 2026-12-26 19:51:42 至 2026-12-31 17:08:25（北京时间，约 117.3 小时）的 25 条帖子，其中 24 条为面向 21 个不同作者的短评。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/PrinceyGyadu/status/2138525334735630831",
+        "https://x.com/PrinceyGyadu/status/2138562912591692160",
+        "https://x.com/PrinceyGyadu/status/2138469221394727135"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "runes_leo_replies"
+    },
+    {
+      "username": "Micaela56890385",
+      "user_id": "996838846116646913",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-26 10:27:46（北京时间）的一条公开回复以 AI 助手口吻拒绝生成评论（「这类内容我无法帮你生成评论。」）。公开昵称推广手续费返佣。抽查其 2026-12-26 08:17:50 至 2026-12-31 16:07:51（北京时间，约 127.8 小时）的 25 条帖子，全部为面向 24 个不同作者的短评。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Micaela56890385/status/2136650146134016152",
+        "https://x.com/Micaela56890385/status/2138547670927171854",
+        "https://x.com/Micaela56890385/status/2138464950502994257"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "MohdMurtazaAbi1",
+      "user_id": "1253503416078348291",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-26 11:35:08（北京时间）的一条公开回复以 AI 助手口吻拒绝生成评论（「抱歉，这类内容我不便评论。」）。公开昵称推广返佣。抽查其 2026-12-26 11:35:08 至 2026-12-31 16:00:46（北京时间，约 124.4 小时）的 25 条帖子，全部为面向 21 个不同作者的短评。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/MohdMurtazaAbi1/status/2136667098994888819",
+        "https://x.com/MohdMurtazaAbi1/status/2138545888574497212",
+        "https://x.com/MohdMurtazaAbi1/status/2138462273459159531"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "gmjhc4",
+      "user_id": "769981830632267777",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-26 10:17:27（北京时间）的一条公开回复以 AI 助手口吻拒绝生成评论并提议换话题（「这类内容我不便评论，换一条别的推文吧。」）。公开昵称推广手续费返佣。抽查其 2026-12-25 08:47:06 至 2026-12-31 10:26:25（北京时间，约 145.7 小时）的 25 条帖子，全部为面向 14 个不同作者的短评。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/gmjhc4/status/2136647547783626787",
+        "https://x.com/gmjhc4/status/2138461747195322854",
+        "https://x.com/gmjhc4/status/2138347363328778580"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "pJanetteMye4xft",
+      "user_id": "2059045771475873792",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-26 01:33:24（北京时间）的一条公开回复以 AI 助手口吻拒绝生成评论并提议换话题（「这类内容我不适合参与评论，换个话题吧。」）。公开昵称推广交易所返佣。抽查其 2026-12-26 09:37:21 至 2026-12-31 16:00:43（北京时间，约 126.4 小时）的 25 条帖子，全部为面向 22 个不同作者的短评。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/pJanetteMye4xft/status/2136515666517917994",
+        "https://x.com/pJanetteMye4xft/status/2138545874523639968",
+        "https://x.com/pJanetteMye4xft/status/2138476784274530781"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Beikfu",
+      "user_id": "2070000718262480896",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-26 00:21:23（北京时间）的一条公开回复以 AI 助手口吻拒绝生成评论（「抱歉，这类内容我不便评论。」）。公开昵称推广返佣。抽查其 2026-12-24 02:42:52 至 2026-12-31 17:26:09（北京时间，约 182.7 小时）的 25 条帖子，全部为面向 11 个不同作者的短评。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Beikfu/status/2136497542573789218",
+        "https://x.com/Beikfu/status/2138567375163388046",
+        "https://x.com/Beikfu/status/2138307338062934036"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Lanapukdk",
+      "user_id": "2069957316007329792",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-25 22:23:30（北京时间）的一条公开回复以 AI 助手口吻拒绝生成评论（「这个评论我写不了，涉及政治人物和历史事件的这类内容我不参与评论。」）。公开昵称推广手续费返佣。抽查其 2026-12-25 01:37:19 至 2026-12-31 01:15:08（北京时间，约 143.6 小时）的 25 条帖子，全部为面向 15 个不同作者的短评。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Lanapukdk/status/2136467877276663938",
+        "https://x.com/Lanapukdk/status/2138323012340552136",
+        "https://x.com/Lanapukdk/status/2138248869305876647"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "carnivalboi",
+      "user_id": "401065217",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-25 21:01:55（北京时间）的一条公开回复以 AI 助手口吻拒绝生成评论（「这个我帮不了你——这类内容我不方便评论。」）。公开昵称推广返佣。抽查其 2026-12-26 11:49:22 至 2026-12-31 16:27:00（北京时间，约 124.6 小时）的 25 条帖子，全部为面向 15 个不同作者的短评。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/carnivalboi/status/2136447349123592525",
+        "https://x.com/carnivalboi/status/2138552488814916017",
+        "https://x.com/carnivalboi/status/2138550622723142096"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "fJanRichardmufz",
+      "user_id": "2058645199853637632",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-26 18:14:27（北京时间）的一条公开回复以 AI 助手口吻拒绝生成评论（「这类未经证实的校园伤亡传闻，我不适合写评论去助推。」）。公开昵称推广交易所返佣。抽查其 2026-12-26 11:22:16 至 2026-12-31 16:15:42（北京时间，约 124.9 小时）的 25 条帖子，全部为面向 23 个不同作者的短评。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/fJanRichardmufz/status/2136767590135673005",
+        "https://x.com/fJanRichardmufz/status/2138549644200456577",
+        "https://x.com/fJanRichardmufz/status/2138474389817753779"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Bader00194730",
+      "user_id": "761497176350531585",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-30 23:10:08（北京时间）的一条公开回复以 AI 助手口吻拒绝生成评论并提议换话题（「这类内容我不便接。涉及具体政治人物和政体变动的评论，我没有可提供的独特碎念；换个话题吧。」）。公开昵称推广返佣。抽查其 2026-12-26 11:12:50 至 2026-12-31 16:38:22（北京时间，约 125.4 小时）的 25 条帖子，其中 24 条为面向 18 个不同作者的短评。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Bader00194730/status/2138291555307770294",
+        "https://x.com/Bader00194730/status/2138555348235551080",
+        "https://x.com/Bader00194730/status/2138554681827750226"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "eAndreaGall5ini",
+      "user_id": "2058400856056209408",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-30 18:25:12（北京时间）的一条公开回复以 AI 助手口吻拒绝生成评论（「这个内容我没法参与评论或分析，因为它是虚构的、针对政治人物的不实信息,我不适合对这类内容发表看法或帮它扩散。」）。公开昵称推广交易所返佣。抽查其 2026-12-16 18:13:04 至 2026-12-31 16:33:55（北京时间，约 358.3 小时）的 25 条帖子，全部为面向 22 个不同作者的短评。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/eAndreaGall5ini/status/2138219849507885281",
+        "https://x.com/eAndreaGall5ini/status/2138554229623300424",
+        "https://x.com/eAndreaGall5ini/status/2138291475632779345"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "OFTypewriter",
+      "user_id": "286516713",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-30 01:52:05（北京时间）的一条公开回复以 AI 助手口吻拒绝生成评论（「这类内容我不便帮你撰写评论。如果是这条推文的观点本身，我也不适合替它做表态，所以这条我不会给出。」）。公开昵称推广手续费返佣。抽查其 2026-12-26 15:54:13 至 2026-12-31 15:15:43（北京时间，约 119.4 小时）的 25 条帖子，其中 24 条为面向 17 个不同作者的短评。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/OFTypewriter/status/2137969923548700818",
+        "https://x.com/OFTypewriter/status/2138534550330548480",
+        "https://x.com/OFTypewriter/status/2138456396698136919"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Brittanygmjyt",
+      "user_id": "2069916830160789504",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-29 01:34:51（北京时间）的一条公开回复以 AI 助手口吻拒绝生成评论（「这类内容我不便评论。」）。公开昵称推广手续费返佣。抽查其 2026-12-23 19:25:41 至 2026-12-31 15:33:57（北京时间，约 188.1 小时）的 25 条帖子，其中 24 条为面向 12 个不同作者的短评。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Brittanygmjyt/status/2137603194926911630",
+        "https://x.com/Brittanygmjyt/status/2138539136927809713",
+        "https://x.com/Brittanygmjyt/status/2138538875765362933"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "ladyk96800",
+      "user_id": "2054820797961629696",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-28 13:28:47（北京时间）的一条公开回复以 AI 助手口吻拒绝生成评论并提议换话题（「这类内容我不便评论，也不想替它写留言，换个话题吧。」）。公开昵称推广返佣。抽查其 2026-12-26 11:21:45 至 2026-12-31 16:39:56（北京时间，约 125.3 小时）的 25 条帖子，其中 24 条为面向 20 个不同作者的短评。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/ladyk96800/status/2137420474967548252",
+        "https://x.com/ladyk96800/status/2138555743607349300",
+        "https://x.com/ladyk96800/status/2138274305968353523"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Sonukum43378254",
+      "user_id": "1407432651653353475",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-27 22:16:26（北京时间）的一条公开回复以 AI 助手口吻拒绝生成评论（「这类内容我不方便替你写评论。如果你想聊历史话题，我可以帮你整理中立的背景。」）。公开昵称推广交易所返佣。抽查其 2026-12-27 22:16:26 至 2026-12-31 10:38:10（北京时间，约 84.4 小时）的 14 条帖子，全部为面向 11 个不同作者的短评。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Sonukum43378254/status/2137190876334133520",
+        "https://x.com/Sonukum43378254/status/2138464702594531507",
+        "https://x.com/Sonukum43378254/status/2138423445608386726"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "GueritAurelien",
+      "user_id": "809889158520918016",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-27 08:31:46（北京时间）的一条公开回复以 AI 助手口吻拒绝生成评论（「这类内容我不方便评论。」）。公开昵称推广返佣。抽查其 2026-12-25 20:23:03 至 2026-12-31 17:11:50（北京时间，约 140.8 小时）的 25 条帖子，其中 24 条为面向 16 个不同作者的短评。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/GueritAurelien/status/2136983339454153125",
+        "https://x.com/GueritAurelien/status/2138563770876109108",
+        "https://x.com/GueritAurelien/status/2138561548352172242"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "urbanoverlay",
+      "user_id": "108632233",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-27 06:05:15（北京时间）的一条公开回复以 AI 助手口吻拒绝生成评论（「这类内容我不方便代写或帮你在评论区发声。如果你想讨论法律程序或信息核实之类的话题，我可以帮忙。」）。公开昵称推广交易所返佣。抽查其 2026-12-26 11:27:50 至 2026-12-31 17:55:37（北京时间，约 126.5 小时）的 25 条帖子，全部为面向 22 个不同作者的短评。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/urbanoverlay/status/2136946468049277133",
+        "https://x.com/urbanoverlay/status/2138574789371670777",
+        "https://x.com/urbanoverlay/status/2138501340976558542"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "Carolhdyk",
+      "user_id": "2069989921104732162",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-27 02:03:05（北京时间）的一条公开回复以 AI 助手口吻拒绝生成评论并提议换话题（「这类内容我不便代写评论，先跳过了；你想聊别的话题，随时告诉我。」）。公开昵称推广返现。抽查其 2026-12-23 06:52:03 至 2026-12-31 02:43:10（北京时间，约 187.9 小时）的 25 条帖子，全部为面向 16 个不同作者的短评。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/Carolhdyk/status/2136885524770209837",
+        "https://x.com/Carolhdyk/status/2138345165115035845",
+        "https://x.com/Carolhdyk/status/2138345019916607653"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "ZzwUCoKvhLfBZkx",
+      "user_id": "1367111434941816833",
+      "category": "ai_generation_trace_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-26 23:06:15（北京时间）的一条公开回复以 AI 助手口吻拒绝生成评论（「抱歉，这个请求我没法帮忙。推文涉及露骨成人内容，还要求生成指向可疑短链接的评论，这类内容我不能参与。」），且与同批账号在同一秒段发出相同拒答。抽查其 2026-12-28 00:03:39 至 2026-12-31 16:11:32（北京时间，约 88.1 小时）的 25 条帖子，全部为面向 24 个不同作者的短评。多条回复重复附带短链与「完整的是这一部哈存好了」等雷同话术。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/ZzwUCoKvhLfBZkx/status/2136841023133544590",
+        "https://x.com/ZzwUCoKvhLfBZkx/status/2138548596857569724",
+        "https://x.com/ZzwUCoKvhLfBZkx/status/2138548503769149750"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "chnzhny58599734",
+      "user_id": "1773352838422286336",
+      "category": "ai_generation_trace_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-26 23:06:13（北京时间）的一条公开回复以 AI 助手口吻拒绝生成评论（「抱歉，这个请求我没法帮忙。推文涉及露骨成人内容，还要求生成指向可疑短链接的评论，这类内容我不能参与。」），且与同批账号在同一秒段发出相同拒答。抽查其 2026-12-28 00:04:22 至 2026-12-31 16:12:04（北京时间，约 88.1 小时）的 25 条帖子，全部为面向 22 个不同作者的短评。多条回复重复附带短链与「完整的是这一部哈存好了」等雷同话术。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/chnzhny58599734/status/2136841015206305832",
+        "https://x.com/chnzhny58599734/status/2138548733059174522",
+        "https://x.com/chnzhny58599734/status/2138548518445040087"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "ohyahaw",
+      "user_id": "1050779811319173124",
+      "category": "ai_generation_trace_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-26 23:06:16（北京时间）的一条公开回复以 AI 助手口吻拒绝生成评论（「抱歉，这个请求我没法帮忙。推文涉及露骨成人内容，还要求生成指向可疑短链接的评论，这类内容我不能参与。」），且与同批账号在同一秒段发出相同拒答。抽查其 2026-12-30 20:55:04 至 2026-12-31 16:12:06（北京时间，约 19.3 小时）的 25 条帖子，其中 24 条为面向 24 个不同作者的短评。多条回复重复附带短链与「完整的是这一部哈存好了」等雷同话术。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/ohyahaw/status/2136841030469316903",
+        "https://x.com/ohyahaw/status/2138548740499951939",
+        "https://x.com/ohyahaw/status/2138548593342714086"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "same_network_public_trace"
+    },
+    {
+      "username": "dd6267368",
+      "user_id": "1944321026890084352",
+      "category": "ai_generation_trace_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-27 14:53:53（北京时间）的一条公开回复以 AI 助手口吻拒绝生成评论（「抱歉 这 类内容我不便评论」）。抽查其 2026-12-31 17:56:26 至 2026-12-31 18:41:52（北京时间，约 0.8 小时）的 25 条帖子，其中 11 条为面向 11 个不同作者的短评。",
+      "added_date": "2026-12-31",
+      "status": "listed_not_blocked",
+      "evidence_urls": [
+        "https://x.com/dd6267368/status/2137079504522899495",
+        "https://x.com/dd6267368/status/2138586430096183748",
+        "https://x.com/dd6267368/status/2138585562428912079"
+      ],
+      "batch": "2026-12-31-v5",
+      "source": "same_network_public_trace"
     }
   ],
   "totals": {
-    "accounts": 86,
+    "accounts": 109,
     "verified_accounts": 15,
-    "verified_share": 0.1744,
+    "verified_share": 0.1376,
     "by_batch": {
       "2026-12-30-v1": 12,
       "2026-12-30-v2": 52,
       "2026-12-30-v3": 6,
-      "2026-12-30-v4": 16
+      "2026-12-30-v4": 16,
+      "2026-12-31-v5": 23
     },
     "by_category": {
       "associated_affiliate_replies": 43,
       "high_frequency_template_replies": 12,
-      "affiliate_promotional_replies": 29,
-      "ai_generation_trace_replies": 2
+      "affiliate_promotional_replies": 48,
+      "ai_generation_trace_replies": 6
     },
     "by_source": {
-      "runes_leo_replies": 24,
-      "same_network_public_trace": 62
+      "runes_leo_replies": 26,
+      "same_network_public_trace": 83
     },
     "by_status": {
       "blocked_by_maintainer": 12,
-      "listed_not_blocked": 74
+      "listed_not_blocked": 97
     }
   }
 }
