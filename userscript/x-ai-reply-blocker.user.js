@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name X AI Reply Blocker
 // @namespace https://github.com/runesleo/x-ai-reply-blocklist
-// @version 1.0.3
+// @version 1.0.4
 // @description 在 X 帖子详情页本地折叠公开名单中账号的回复，可逐条展开。
 // @match https://x.com/*
 // @run-at document-idle
@@ -122,7 +122,29 @@ const replyBlocklist = [
   ["ZzwUCoKvhLfBZkx","1367111434941816833"],
   ["chnzhny58599734","1773352838422286336"],
   ["ohyahaw","1050779811319173124"],
-  ["dd6267368","1944321026890084352"]
+  ["dd6267368","1944321026890084352"],
+  ["RajeevC36190675","1202488712082288640"],
+  ["F_Widiyanto678","1896396771162808320"],
+  ["army_baghel","1487322045683990536"],
+  ["TriciaHine80426","2052529457550802950"],
+  ["illilly5","1268566468616163331"],
+  ["hRuthHesstrnk","2058740170216640512"],
+  ["RomeroAlis17523","2054820753086840832"],
+  ["Rohitkumar8971","4713586214"],
+  ["Sherricmwy","2069999880173400065"],
+  ["cJackieButl9tto","2060383815239909379"],
+  ["Carpley","191854580"],
+  ["Farheen42682457","1815090396063465472"],
+  ["mfarazkhan3","625052239"],
+  ["Sandrairhpr","2070158983168458753"],
+  ["MarkRobiso","2393960630"],
+  ["jacopeus","1338693026089029635"],
+  ["talbott_ti75139","2055706209907281920"],
+  ["Krishna42900942","1101430869208657920"],
+  ["JNicola44875171","1742421803820269568"],
+  ["rbati_naoufal","2547659302"],
+  ["Adrianay2ea","2070047885073268736"],
+  ["Allisonswymu","2070067414297931776"]
 ];
 
 function createReplyFilter(accounts) {
