@@ -8,6 +8,11 @@ permissions:
   contents: read
   issues: read
 
+# Label and description edits can arrive in quick succession; only the latest run should report.
+concurrency:
+  group: removal-guard-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
 jobs:
   removals:
     runs-on: ubuntu-latest
