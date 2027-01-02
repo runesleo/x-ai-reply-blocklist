@@ -61,8 +61,9 @@ def pull_request():
 
 
 def linked_issue_numbers(body, repository):
-    # Template comments contain example references such as `Closes #12`.
-    body = re.sub(r"<!--.*?-->", "", body, flags=re.DOTALL)
+    # Template comments contain example references such as `Closes #12`. GitHub also
+    # hides everything after an unclosed comment.
+    body = re.sub(r"<!--.*?(?:-->|\Z)", "", body, flags=re.DOTALL)
     own_url = re.escape(f"https://github.com/{repository}/issues/")
     numbers = []
     for match in re.finditer(rf"(?<![\w/#])#([0-9]+)\b|{own_url}([0-9]+)\b", body, re.IGNORECASE):
