@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "batch": 7,
-  "updated_date": "2027-01-01",
+  "updated_date": "2027-01-02",
   "observed_date": "2027-01-01",
   "timezone": "Asia/Shanghai",
   "sample": {
@@ -2062,7 +2062,7 @@
       "verified": true,
       "evidence_summary": "2027-01-01（北京时间）在 @runes_leo 当天几乎每条主帖下都留有回复，并按固定节奏分轮发帖：13:55、15:44、16:58、18:18 连续四轮，每轮先发 1 条带图主帖，随后几分钟内分别回复 @runes_leo 和另一位固定作者各 1 条，句式高度模板化。四轮中回复 @runes_leo 的时间依次为 13:56:43、15:47:22、17:00:27 和 18:20:50，第四轮回复另一位作者的时间为 18:23:11。",
       "added_date": "2027-01-01",
-      "status": "listed_not_blocked",
+      "status": "blocked_by_maintainer",
       "evidence_urls": [
         "https://x.com/NikulaTesla/status/2138943523772944411",
         "https://x.com/NikulaTesla/status/2138944116130250839",
@@ -2080,7 +2080,7 @@
       "verified": true,
       "evidence_summary": "2027-01-01 14:22:20 至 14:25:40（北京时间），200 秒（约 3.3 分钟）内连发 6 条长评论，相邻两条间隔 38 至 46 秒，句式高度模板化。其中 14:24:22 和 14:25:01 的 2 条连续回复 @runes_leo，14:25:40 的 1 条是回复其他作者的英文评论。另于 2026-12-31 23:27:48 至 23:30:24（北京时间）的 156 秒内以 48 至 55 秒的间隔连发 4 条同样模板化的评论，其中第 1 条回复 @runes_leo。",
       "added_date": "2027-01-01",
-      "status": "listed_not_blocked",
+      "status": "blocked_by_maintainer",
       "evidence_urls": [
         "https://x.com/jake38321044/status/2138884180645998886",
         "https://x.com/jake38321044/status/2138884015147086312",
@@ -2115,8 +2115,8 @@
       "same_network_public_trace": 103
     },
     "by_status": {
-      "blocked_by_maintainer": 12,
-      "listed_not_blocked": 121
+      "blocked_by_maintainer": 14,
+      "listed_not_blocked": 119
     }
   }
 }
