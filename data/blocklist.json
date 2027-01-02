@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "batch": 7,
-  "updated_date": "2027-01-01",
-  "observed_date": "2027-01-01",
+  "batch": 8,
+  "updated_date": "2027-01-02",
+  "observed_date": "2027-01-02",
   "timezone": "Asia/Shanghai",
   "sample": {
     "main_posts": 15,
@@ -2062,7 +2062,7 @@
       "verified": true,
       "evidence_summary": "2027-01-01（北京时间）在 @runes_leo 当天几乎每条主帖下都留有回复，并按固定节奏分轮发帖：13:55、15:44、16:58、18:18 连续四轮，每轮先发 1 条带图主帖，随后几分钟内分别回复 @runes_leo 和另一位固定作者各 1 条，句式高度模板化。四轮中回复 @runes_leo 的时间依次为 13:56:43、15:47:22、17:00:27 和 18:20:50，第四轮回复另一位作者的时间为 18:23:11。",
       "added_date": "2027-01-01",
-      "status": "listed_not_blocked",
+      "status": "blocked_by_maintainer",
       "evidence_urls": [
         "https://x.com/NikulaTesla/status/2138943523772944411",
         "https://x.com/NikulaTesla/status/2138944116130250839",
@@ -2080,7 +2080,7 @@
       "verified": true,
       "evidence_summary": "2027-01-01 14:22:20 至 14:25:40（北京时间），200 秒（约 3.3 分钟）内连发 6 条长评论，相邻两条间隔 38 至 46 秒，句式高度模板化。其中 14:24:22 和 14:25:01 的 2 条连续回复 @runes_leo，14:25:40 的 1 条是回复其他作者的英文评论。另于 2026-12-31 23:27:48 至 23:30:24（北京时间）的 156 秒内以 48 至 55 秒的间隔连发 4 条同样模板化的评论，其中第 1 条回复 @runes_leo。",
       "added_date": "2027-01-01",
-      "status": "listed_not_blocked",
+      "status": "blocked_by_maintainer",
       "evidence_urls": [
         "https://x.com/jake38321044/status/2138884180645998886",
         "https://x.com/jake38321044/status/2138884015147086312",
@@ -2089,12 +2089,46 @@
       ],
       "batch": "2027-01-01-v7",
       "source": "runes_leo_replies"
+    },
+    {
+      "username": "johnyfdps",
+      "user_id": "2127258867478548480",
+      "category": "high_frequency_template_replies",
+      "verified": false,
+      "evidence_summary": "2027-01-01 22:59:34 至 2027-01-02 09:01:16（北京时间）按约每 2 小时一轮的固定节奏连续发帖六轮，每轮都在整点前后 4 分钟内开始：先发 1 条取材自他人热门帖的主帖，29 至 72 秒后自回复标注原帖来源和浏览数据，随后回复另一位作者一条 83 至 109 字、句式雷同的中文长评论，每轮从发主帖到发出这条回复历时 76 至 148 秒。六轮的回复对象是 6 个不同作者，其中 2027-01-01 23:00:50 的一条回复 @runes_leo，距所回复的帖子发布 48 秒。",
+      "added_date": "2027-01-02",
+      "status": "blocked_by_maintainer",
+      "evidence_urls": [
+        "https://x.com/johnyfdps/status/2139013989434790068",
+        "https://x.com/johnyfdps/status/2139045452775637353",
+        "https://x.com/johnyfdps/status/2139074701561630776",
+        "https://x.com/johnyfdps/status/2139165091153231957"
+      ],
+      "batch": "2027-01-02-v8",
+      "source": "runes_leo_replies"
+    },
+    {
+      "username": "SACHINP38538549",
+      "user_id": "760351801480736768",
+      "category": "affiliate_promotional_replies",
+      "verified": false,
+      "evidence_summary": "2026-12-29 08:07:22 和 2027-01-01 22:06:47（北京时间）两次在 @runes_leo 评论区发表短评，两次都在所回复帖子发布 6 分 44 秒后发出。公开昵称推广欧易返佣。抽查其 2026-12-28 08:31:26 至 2027-01-02 09:16:11（北京时间）的 17 条帖子，其中 15 条为面向 13 个不同作者的回复，全部是 9 至 14 字、无标点的一句式短评；这 15 条中有 11 条在所回复帖子发布后 6 至 10 分钟内发出，其余 4 条在 10 至 20 分钟内发出。",
+      "added_date": "2027-01-02",
+      "status": "blocked_by_maintainer",
+      "evidence_urls": [
+        "https://x.com/SACHINP38538549/status/2139000386510070185",
+        "https://x.com/SACHINP38538549/status/2137701976381231342",
+        "https://x.com/SACHINP38538549/status/2138902368557375933",
+        "https://x.com/SACHINP38538549/status/2139168848431722746"
+      ],
+      "batch": "2027-01-02-v8",
+      "source": "runes_leo_replies"
     }
   ],
   "totals": {
-    "accounts": 133,
+    "accounts": 135,
     "verified_accounts": 17,
-    "verified_share": 0.1278,
+    "verified_share": 0.1259,
     "by_batch": {
       "2026-12-30-v1": 12,
       "2026-12-30-v2": 52,
@@ -2102,21 +2136,22 @@
       "2026-12-30-v4": 16,
       "2026-12-31-v5": 23,
       "2027-01-01-v6": 22,
-      "2027-01-01-v7": 2
+      "2027-01-01-v7": 2,
+      "2027-01-02-v8": 2
     },
     "by_category": {
       "associated_affiliate_replies": 43,
-      "high_frequency_template_replies": 14,
-      "affiliate_promotional_replies": 69,
+      "high_frequency_template_replies": 15,
+      "affiliate_promotional_replies": 70,
       "ai_generation_trace_replies": 7
     },
     "by_source": {
-      "runes_leo_replies": 30,
+      "runes_leo_replies": 32,
       "same_network_public_trace": 103
     },
     "by_status": {
-      "blocked_by_maintainer": 12,
-      "listed_not_blocked": 121
+      "blocked_by_maintainer": 16,
+      "listed_not_blocked": 119
     }
   }
 }

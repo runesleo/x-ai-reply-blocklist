@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name X AI Reply Blocker
 // @namespace https://github.com/runesleo/x-ai-reply-blocklist
-// @version 1.0.5
+// @version 1.0.6
 // @description 在 X 帖子详情页本地折叠公开名单中账号的回复，可逐条展开。
 // @match https://x.com/*
 // @run-at document-idle
@@ -146,7 +146,9 @@ const replyBlocklist = [
   ["Adrianay2ea","2070047885073268736"],
   ["Allisonswymu","2070067414297931776"],
   ["NikulaTesla","1455853232534659073"],
-  ["jake38321044","1306516814"]
+  ["jake38321044","1306516814"],
+  ["johnyfdps","2127258867478548480"],
+  ["SACHINP38538549","760351801480736768"]
 ];
 
 function createReplyFilter(accounts) {
